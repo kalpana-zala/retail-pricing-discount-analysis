@@ -1,0 +1,1561 @@
+Week Start,SKU,Category,Store,MRP (INR),Unit Cost (INR),Discount %,Discount Band,Units Sold
+2026-01-05,SKU001,Baby Care,Store North,885.0,584.93,0.0,No discount,56
+2026-01-05,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,38
+2026-01-05,SKU001,Baby Care,Store West,885.0,584.93,0.05,1-10%,55
+2026-01-05,SKU002,Baby Care,Store North,490.0,327.79,0.05,1-10%,45
+2026-01-05,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,50
+2026-01-05,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,62
+2026-01-05,SKU003,Baby Care,Store North,375.0,218.57,0.2,11-20%,23
+2026-01-05,SKU003,Baby Care,Store South,375.0,218.57,0.3,21-30%,73
+2026-01-05,SKU003,Baby Care,Store West,375.0,218.57,0.25,21-30%,131
+2026-01-05,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,70
+2026-01-05,SKU004,Baby Care,Store South,455.0,287.35,0.05,1-10%,43
+2026-01-05,SKU004,Baby Care,Store West,455.0,287.35,0.3,21-30%,58
+2026-01-05,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,63
+2026-01-05,SKU005,Baby Care,Store South,115.0,69.66,0.25,21-30%,125
+2026-01-05,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,92
+2026-01-05,SKU006,Skincare,Store North,870.0,461.77,0.1,1-10%,29
+2026-01-05,SKU006,Skincare,Store South,870.0,461.77,0.15,11-20%,77
+2026-01-05,SKU006,Skincare,Store West,870.0,461.77,0.2,11-20%,99
+2026-01-05,SKU007,Skincare,Store North,130.0,87.23,0.15,11-20%,151
+2026-01-05,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,98
+2026-01-05,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,72
+2026-01-05,SKU008,Skincare,Store North,760.0,395.28,0.1,1-10%,59
+2026-01-05,SKU008,Skincare,Store South,760.0,395.28,0.25,21-30%,69
+2026-01-05,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,49
+2026-01-05,SKU009,Skincare,Store North,440.0,250.59,0.0,No discount,47
+2026-01-05,SKU009,Skincare,Store South,440.0,250.59,0.0,No discount,33
+2026-01-05,SKU009,Skincare,Store West,440.0,250.59,0.15,11-20%,62
+2026-01-05,SKU010,Skincare,Store North,200.0,105.67,0.15,11-20%,63
+2026-01-05,SKU010,Skincare,Store South,200.0,105.67,0.15,11-20%,100
+2026-01-05,SKU010,Skincare,Store West,200.0,105.67,0.05,1-10%,90
+2026-01-05,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,78
+2026-01-05,SKU011,Snacks,Store South,270.0,168.6,0.3,21-30%,146
+2026-01-05,SKU011,Snacks,Store West,270.0,168.6,0.05,1-10%,86
+2026-01-05,SKU012,Snacks,Store North,315.0,179.3,0.25,21-30%,78
+2026-01-05,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,77
+2026-01-05,SKU012,Snacks,Store West,315.0,179.3,0.0,No discount,46
+2026-01-05,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,91
+2026-01-05,SKU013,Snacks,Store South,280.0,149.95,0.15,11-20%,72
+2026-01-05,SKU013,Snacks,Store West,280.0,149.95,0.3,21-30%,109
+2026-01-05,SKU014,Snacks,Store North,560.0,356.73,0.1,1-10%,40
+2026-01-05,SKU014,Snacks,Store South,560.0,356.73,0.15,11-20%,76
+2026-01-05,SKU014,Snacks,Store West,560.0,356.73,0.05,1-10%,74
+2026-01-05,SKU015,Snacks,Store North,885.0,492.29,0.15,11-20%,60
+2026-01-05,SKU015,Snacks,Store South,885.0,492.29,0.05,1-10%,43
+2026-01-05,SKU015,Snacks,Store West,885.0,492.29,0.25,21-30%,72
+2026-01-05,SKU016,Beverages,Store North,195.0,123.47,0.05,1-10%,77
+2026-01-05,SKU016,Beverages,Store South,195.0,123.47,0.25,21-30%,85
+2026-01-05,SKU016,Beverages,Store West,195.0,123.47,0.2,11-20%,120
+2026-01-05,SKU017,Beverages,Store North,330.0,198.45,0.15,11-20%,64
+2026-01-05,SKU017,Beverages,Store South,330.0,198.45,0.25,21-30%,127
+2026-01-05,SKU017,Beverages,Store West,330.0,198.45,0.15,11-20%,50
+2026-01-05,SKU018,Beverages,Store North,655.0,384.57,0.15,11-20%,76
+2026-01-05,SKU018,Beverages,Store South,655.0,384.57,0.2,11-20%,60
+2026-01-05,SKU018,Beverages,Store West,655.0,384.57,0.2,11-20%,64
+2026-01-05,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,87
+2026-01-05,SKU019,Beverages,Store South,370.0,218.43,0.25,21-30%,102
+2026-01-05,SKU019,Beverages,Store West,370.0,218.43,0.15,11-20%,54
+2026-01-05,SKU020,Beverages,Store North,445.0,231.45,0.05,1-10%,59
+2026-01-05,SKU020,Beverages,Store South,445.0,231.45,0.2,11-20%,73
+2026-01-05,SKU020,Beverages,Store West,445.0,231.45,0.15,11-20%,84
+2026-01-12,SKU001,Baby Care,Store North,885.0,584.93,0.25,21-30%,53
+2026-01-12,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,42
+2026-01-12,SKU001,Baby Care,Store West,885.0,584.93,0.0,No discount,51
+2026-01-12,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,52
+2026-01-12,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,51
+2026-01-12,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,43
+2026-01-12,SKU003,Baby Care,Store North,375.0,218.57,0.15,11-20%,72
+2026-01-12,SKU003,Baby Care,Store South,375.0,218.57,0.1,1-10%,89
+2026-01-12,SKU003,Baby Care,Store West,375.0,218.57,0.2,11-20%,83
+2026-01-12,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,52
+2026-01-12,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,70
+2026-01-12,SKU004,Baby Care,Store West,455.0,287.35,0.15,11-20%,46
+2026-01-12,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,76
+2026-01-12,SKU005,Baby Care,Store South,115.0,69.66,0.05,1-10%,49
+2026-01-12,SKU005,Baby Care,Store West,115.0,69.66,0.25,21-30%,165
+2026-01-12,SKU006,Skincare,Store North,870.0,461.77,0.1,1-10%,57
+2026-01-12,SKU006,Skincare,Store South,870.0,461.77,0.3,21-30%,93
+2026-01-12,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,34
+2026-01-12,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,87
+2026-01-12,SKU007,Skincare,Store South,130.0,87.23,0.15,11-20%,95
+2026-01-12,SKU007,Skincare,Store West,130.0,87.23,0.2,11-20%,103
+2026-01-12,SKU008,Skincare,Store North,760.0,395.28,0.1,1-10%,58
+2026-01-12,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,29
+2026-01-12,SKU008,Skincare,Store West,760.0,395.28,0.2,11-20%,61
+2026-01-12,SKU009,Skincare,Store North,440.0,250.59,0.15,11-20%,46
+2026-01-12,SKU009,Skincare,Store South,440.0,250.59,0.1,1-10%,72
+2026-01-12,SKU009,Skincare,Store West,440.0,250.59,0.1,1-10%,49
+2026-01-12,SKU010,Skincare,Store North,200.0,105.67,0.0,No discount,60
+2026-01-12,SKU010,Skincare,Store South,200.0,105.67,0.2,11-20%,127
+2026-01-12,SKU010,Skincare,Store West,200.0,105.67,0.1,1-10%,93
+2026-01-12,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,79
+2026-01-12,SKU011,Snacks,Store South,270.0,168.6,0.2,11-20%,104
+2026-01-12,SKU011,Snacks,Store West,270.0,168.6,0.3,21-30%,137
+2026-01-12,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,47
+2026-01-12,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,22
+2026-01-12,SKU012,Snacks,Store West,315.0,179.3,0.2,11-20%,76
+2026-01-12,SKU013,Snacks,Store North,280.0,149.95,0.05,1-10%,63
+2026-01-12,SKU013,Snacks,Store South,280.0,149.95,0.15,11-20%,51
+2026-01-12,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,68
+2026-01-12,SKU014,Snacks,Store North,560.0,356.73,0.05,1-10%,45
+2026-01-12,SKU014,Snacks,Store South,560.0,356.73,0.1,1-10%,63
+2026-01-12,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,47
+2026-01-12,SKU015,Snacks,Store North,885.0,492.29,0.3,21-30%,58
+2026-01-12,SKU015,Snacks,Store South,885.0,492.29,0.0,No discount,46
+2026-01-12,SKU015,Snacks,Store West,885.0,492.29,0.3,21-30%,42
+2026-01-12,SKU016,Beverages,Store North,195.0,123.47,0.25,21-30%,114
+2026-01-12,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,68
+2026-01-12,SKU016,Beverages,Store West,195.0,123.47,0.15,11-20%,136
+2026-01-12,SKU017,Beverages,Store North,330.0,198.45,0.15,11-20%,63
+2026-01-12,SKU017,Beverages,Store South,330.0,198.45,0.05,1-10%,75
+2026-01-12,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,60
+2026-01-12,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,49
+2026-01-12,SKU018,Beverages,Store South,655.0,384.57,0.2,11-20%,76
+2026-01-12,SKU018,Beverages,Store West,655.0,384.57,0.3,21-30%,88
+2026-01-12,SKU019,Beverages,Store North,370.0,218.43,0.0,No discount,74
+2026-01-12,SKU019,Beverages,Store South,370.0,218.43,0.0,No discount,76
+2026-01-12,SKU019,Beverages,Store West,370.0,218.43,0.05,1-10%,85
+2026-01-12,SKU020,Beverages,Store North,445.0,231.45,0.2,11-20%,77
+2026-01-12,SKU020,Beverages,Store South,445.0,231.45,0.1,1-10%,59
+2026-01-12,SKU020,Beverages,Store West,445.0,231.45,0.15,11-20%,69
+2026-01-19,SKU001,Baby Care,Store North,885.0,584.93,0.05,1-10%,41
+2026-01-19,SKU001,Baby Care,Store South,885.0,584.93,0.05,1-10%,32
+2026-01-19,SKU001,Baby Care,Store West,885.0,584.93,0.15,11-20%,78
+2026-01-19,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,80
+2026-01-19,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,59
+2026-01-19,SKU002,Baby Care,Store West,490.0,327.79,0.3,21-30%,86
+2026-01-19,SKU003,Baby Care,Store North,375.0,218.57,0.3,21-30%,127
+2026-01-19,SKU003,Baby Care,Store South,375.0,218.57,0.1,1-10%,64
+2026-01-19,SKU003,Baby Care,Store West,375.0,218.57,0.15,11-20%,78
+2026-01-19,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,42
+2026-01-19,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,73
+2026-01-19,SKU004,Baby Care,Store West,455.0,287.35,0.2,11-20%,90
+2026-01-19,SKU005,Baby Care,Store North,115.0,69.66,0.2,11-20%,172
+2026-01-19,SKU005,Baby Care,Store South,115.0,69.66,0.2,11-20%,108
+2026-01-19,SKU005,Baby Care,Store West,115.0,69.66,0.3,21-30%,170
+2026-01-19,SKU006,Skincare,Store North,870.0,461.77,0.05,1-10%,42
+2026-01-19,SKU006,Skincare,Store South,870.0,461.77,0.0,No discount,29
+2026-01-19,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,24
+2026-01-19,SKU007,Skincare,Store North,130.0,87.23,0.05,1-10%,86
+2026-01-19,SKU007,Skincare,Store South,130.0,87.23,0.15,11-20%,143
+2026-01-19,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,84
+2026-01-19,SKU008,Skincare,Store North,760.0,395.28,0.15,11-20%,31
+2026-01-19,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,25
+2026-01-19,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,52
+2026-01-19,SKU009,Skincare,Store North,440.0,250.59,0.05,1-10%,59
+2026-01-19,SKU009,Skincare,Store South,440.0,250.59,0.1,1-10%,78
+2026-01-19,SKU009,Skincare,Store West,440.0,250.59,0.1,1-10%,66
+2026-01-19,SKU010,Skincare,Store North,200.0,105.67,0.2,11-20%,98
+2026-01-19,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,63
+2026-01-19,SKU010,Skincare,Store West,200.0,105.67,0.25,21-30%,83
+2026-01-19,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,75
+2026-01-19,SKU011,Snacks,Store South,270.0,168.6,0.15,11-20%,43
+2026-01-19,SKU011,Snacks,Store West,270.0,168.6,0.2,11-20%,97
+2026-01-19,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,103
+2026-01-19,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,114
+2026-01-19,SKU012,Snacks,Store West,315.0,179.3,0.25,21-30%,113
+2026-01-19,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,81
+2026-01-19,SKU013,Snacks,Store South,280.0,149.95,0.0,No discount,53
+2026-01-19,SKU013,Snacks,Store West,280.0,149.95,0.25,21-30%,91
+2026-01-19,SKU014,Snacks,Store North,560.0,356.73,0.25,21-30%,116
+2026-01-19,SKU014,Snacks,Store South,560.0,356.73,0.15,11-20%,86
+2026-01-19,SKU014,Snacks,Store West,560.0,356.73,0.3,21-30%,54
+2026-01-19,SKU015,Snacks,Store North,885.0,492.29,0.1,1-10%,55
+2026-01-19,SKU015,Snacks,Store South,885.0,492.29,0.3,21-30%,72
+2026-01-19,SKU015,Snacks,Store West,885.0,492.29,0.2,11-20%,45
+2026-01-19,SKU016,Beverages,Store North,195.0,123.47,0.1,1-10%,72
+2026-01-19,SKU016,Beverages,Store South,195.0,123.47,0.15,11-20%,86
+2026-01-19,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,52
+2026-01-19,SKU017,Beverages,Store North,330.0,198.45,0.05,1-10%,64
+2026-01-19,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,62
+2026-01-19,SKU017,Beverages,Store West,330.0,198.45,0.05,1-10%,90
+2026-01-19,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,28
+2026-01-19,SKU018,Beverages,Store South,655.0,384.57,0.0,No discount,26
+2026-01-19,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,76
+2026-01-19,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,110
+2026-01-19,SKU019,Beverages,Store South,370.0,218.43,0.05,1-10%,52
+2026-01-19,SKU019,Beverages,Store West,370.0,218.43,0.05,1-10%,79
+2026-01-19,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,58
+2026-01-19,SKU020,Beverages,Store South,445.0,231.45,0.25,21-30%,66
+2026-01-19,SKU020,Beverages,Store West,445.0,231.45,0.25,21-30%,79
+2026-01-26,SKU001,Baby Care,Store North,885.0,584.93,0.1,1-10%,59
+2026-01-26,SKU001,Baby Care,Store South,885.0,584.93,0.25,21-30%,72
+2026-01-26,SKU001,Baby Care,Store West,885.0,584.93,0.25,21-30%,50
+2026-01-26,SKU002,Baby Care,Store North,490.0,327.79,0.1,1-10%,68
+2026-01-26,SKU002,Baby Care,Store South,490.0,327.79,0.25,21-30%,62
+2026-01-26,SKU002,Baby Care,Store West,490.0,327.79,0.25,21-30%,81
+2026-01-26,SKU003,Baby Care,Store North,375.0,218.57,0.25,21-30%,93
+2026-01-26,SKU003,Baby Care,Store South,375.0,218.57,0.0,No discount,54
+2026-01-26,SKU003,Baby Care,Store West,375.0,218.57,0.05,1-10%,50
+2026-01-26,SKU004,Baby Care,Store North,455.0,287.35,0.3,21-30%,117
+2026-01-26,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,55
+2026-01-26,SKU004,Baby Care,Store West,455.0,287.35,0.3,21-30%,90
+2026-01-26,SKU005,Baby Care,Store North,115.0,69.66,0.25,21-30%,115
+2026-01-26,SKU005,Baby Care,Store South,115.0,69.66,0.2,11-20%,49
+2026-01-26,SKU005,Baby Care,Store West,115.0,69.66,0.05,1-10%,79
+2026-01-26,SKU006,Skincare,Store North,870.0,461.77,0.05,1-10%,52
+2026-01-26,SKU006,Skincare,Store South,870.0,461.77,0.0,No discount,49
+2026-01-26,SKU006,Skincare,Store West,870.0,461.77,0.25,21-30%,61
+2026-01-26,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,79
+2026-01-26,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,94
+2026-01-26,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,104
+2026-01-26,SKU008,Skincare,Store North,760.0,395.28,0.1,1-10%,77
+2026-01-26,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,41
+2026-01-26,SKU008,Skincare,Store West,760.0,395.28,0.15,11-20%,51
+2026-01-26,SKU009,Skincare,Store North,440.0,250.59,0.1,1-10%,47
+2026-01-26,SKU009,Skincare,Store South,440.0,250.59,0.3,21-30%,106
+2026-01-26,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,63
+2026-01-26,SKU010,Skincare,Store North,200.0,105.67,0.1,1-10%,81
+2026-01-26,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,57
+2026-01-26,SKU010,Skincare,Store West,200.0,105.67,0.25,21-30%,108
+2026-01-26,SKU011,Snacks,Store North,270.0,168.6,0.1,1-10%,48
+2026-01-26,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,50
+2026-01-26,SKU011,Snacks,Store West,270.0,168.6,0.3,21-30%,96
+2026-01-26,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,47
+2026-01-26,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,66
+2026-01-26,SKU012,Snacks,Store West,315.0,179.3,0.1,1-10%,85
+2026-01-26,SKU013,Snacks,Store North,280.0,149.95,0.25,21-30%,128
+2026-01-26,SKU013,Snacks,Store South,280.0,149.95,0.1,1-10%,77
+2026-01-26,SKU013,Snacks,Store West,280.0,149.95,0.1,1-10%,92
+2026-01-26,SKU014,Snacks,Store North,560.0,356.73,0.1,1-10%,49
+2026-01-26,SKU014,Snacks,Store South,560.0,356.73,0.0,No discount,29
+2026-01-26,SKU014,Snacks,Store West,560.0,356.73,0.25,21-30%,112
+2026-01-26,SKU015,Snacks,Store North,885.0,492.29,0.25,21-30%,62
+2026-01-26,SKU015,Snacks,Store South,885.0,492.29,0.3,21-30%,84
+2026-01-26,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,43
+2026-01-26,SKU016,Beverages,Store North,195.0,123.47,0.1,1-10%,112
+2026-01-26,SKU016,Beverages,Store South,195.0,123.47,0.25,21-30%,106
+2026-01-26,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,33
+2026-01-26,SKU017,Beverages,Store North,330.0,198.45,0.05,1-10%,38
+2026-01-26,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,31
+2026-01-26,SKU017,Beverages,Store West,330.0,198.45,0.05,1-10%,70
+2026-01-26,SKU018,Beverages,Store North,655.0,384.57,0.1,1-10%,47
+2026-01-26,SKU018,Beverages,Store South,655.0,384.57,0.1,1-10%,46
+2026-01-26,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,47
+2026-01-26,SKU019,Beverages,Store North,370.0,218.43,0.2,11-20%,61
+2026-01-26,SKU019,Beverages,Store South,370.0,218.43,0.2,11-20%,101
+2026-01-26,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,38
+2026-01-26,SKU020,Beverages,Store North,445.0,231.45,0.1,1-10%,76
+2026-01-26,SKU020,Beverages,Store South,445.0,231.45,0.1,1-10%,84
+2026-01-26,SKU020,Beverages,Store West,445.0,231.45,0.25,21-30%,62
+2026-02-02,SKU001,Baby Care,Store North,885.0,584.93,0.2,11-20%,45
+2026-02-02,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,41
+2026-02-02,SKU001,Baby Care,Store West,885.0,584.93,0.0,No discount,30
+2026-02-02,SKU002,Baby Care,Store North,490.0,327.79,0.2,11-20%,44
+2026-02-02,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,56
+2026-02-02,SKU002,Baby Care,Store West,490.0,327.79,0.2,11-20%,87
+2026-02-02,SKU003,Baby Care,Store North,375.0,218.57,0.3,21-30%,78
+2026-02-02,SKU003,Baby Care,Store South,375.0,218.57,0.0,No discount,53
+2026-02-02,SKU003,Baby Care,Store West,375.0,218.57,0.15,11-20%,75
+2026-02-02,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,46
+2026-02-02,SKU004,Baby Care,Store South,455.0,287.35,0.05,1-10%,53
+2026-02-02,SKU004,Baby Care,Store West,455.0,287.35,0.15,11-20%,27
+2026-02-02,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,100
+2026-02-02,SKU005,Baby Care,Store South,115.0,69.66,0.25,21-30%,181
+2026-02-02,SKU005,Baby Care,Store West,115.0,69.66,0.25,21-30%,137
+2026-02-02,SKU006,Skincare,Store North,870.0,461.77,0.15,11-20%,39
+2026-02-02,SKU006,Skincare,Store South,870.0,461.77,0.05,1-10%,37
+2026-02-02,SKU006,Skincare,Store West,870.0,461.77,0.25,21-30%,42
+2026-02-02,SKU007,Skincare,Store North,130.0,87.23,0.25,21-30%,105
+2026-02-02,SKU007,Skincare,Store South,130.0,87.23,0.3,21-30%,90
+2026-02-02,SKU007,Skincare,Store West,130.0,87.23,0.1,1-10%,114
+2026-02-02,SKU008,Skincare,Store North,760.0,395.28,0.0,No discount,42
+2026-02-02,SKU008,Skincare,Store South,760.0,395.28,0.25,21-30%,74
+2026-02-02,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,35
+2026-02-02,SKU009,Skincare,Store North,440.0,250.59,0.05,1-10%,47
+2026-02-02,SKU009,Skincare,Store South,440.0,250.59,0.15,11-20%,41
+2026-02-02,SKU009,Skincare,Store West,440.0,250.59,0.15,11-20%,81
+2026-02-02,SKU010,Skincare,Store North,200.0,105.67,0.0,No discount,63
+2026-02-02,SKU010,Skincare,Store South,200.0,105.67,0.1,1-10%,89
+2026-02-02,SKU010,Skincare,Store West,200.0,105.67,0.15,11-20%,74
+2026-02-02,SKU011,Snacks,Store North,270.0,168.6,0.3,21-30%,111
+2026-02-02,SKU011,Snacks,Store South,270.0,168.6,0.1,1-10%,78
+2026-02-02,SKU011,Snacks,Store West,270.0,168.6,0.1,1-10%,93
+2026-02-02,SKU012,Snacks,Store North,315.0,179.3,0.05,1-10%,40
+2026-02-02,SKU012,Snacks,Store South,315.0,179.3,0.25,21-30%,65
+2026-02-02,SKU012,Snacks,Store West,315.0,179.3,0.0,No discount,80
+2026-02-02,SKU013,Snacks,Store North,280.0,149.95,0.05,1-10%,72
+2026-02-02,SKU013,Snacks,Store South,280.0,149.95,0.3,21-30%,87
+2026-02-02,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,42
+2026-02-02,SKU014,Snacks,Store North,560.0,356.73,0.05,1-10%,50
+2026-02-02,SKU014,Snacks,Store South,560.0,356.73,0.05,1-10%,61
+2026-02-02,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,32
+2026-02-02,SKU015,Snacks,Store North,885.0,492.29,0.0,No discount,50
+2026-02-02,SKU015,Snacks,Store South,885.0,492.29,0.0,No discount,46
+2026-02-02,SKU015,Snacks,Store West,885.0,492.29,0.25,21-30%,66
+2026-02-02,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,72
+2026-02-02,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,111
+2026-02-02,SKU016,Beverages,Store West,195.0,123.47,0.05,1-10%,90
+2026-02-02,SKU017,Beverages,Store North,330.0,198.45,0.3,21-30%,99
+2026-02-02,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,59
+2026-02-02,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,86
+2026-02-02,SKU018,Beverages,Store North,655.0,384.57,0.05,1-10%,76
+2026-02-02,SKU018,Beverages,Store South,655.0,384.57,0.0,No discount,60
+2026-02-02,SKU018,Beverages,Store West,655.0,384.57,0.3,21-30%,35
+2026-02-02,SKU019,Beverages,Store North,370.0,218.43,0.0,No discount,51
+2026-02-02,SKU019,Beverages,Store South,370.0,218.43,0.2,11-20%,87
+2026-02-02,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,75
+2026-02-02,SKU020,Beverages,Store North,445.0,231.45,0.05,1-10%,54
+2026-02-02,SKU020,Beverages,Store South,445.0,231.45,0.1,1-10%,49
+2026-02-02,SKU020,Beverages,Store West,445.0,231.45,0.0,No discount,46
+2026-02-09,SKU001,Baby Care,Store North,885.0,584.93,0.25,21-30%,80
+2026-02-09,SKU001,Baby Care,Store South,885.0,584.93,0.2,11-20%,42
+2026-02-09,SKU001,Baby Care,Store West,885.0,584.93,0.3,21-30%,51
+2026-02-09,SKU002,Baby Care,Store North,490.0,327.79,0.1,1-10%,58
+2026-02-09,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,52
+2026-02-09,SKU002,Baby Care,Store West,490.0,327.79,0.05,1-10%,64
+2026-02-09,SKU003,Baby Care,Store North,375.0,218.57,0.1,1-10%,58
+2026-02-09,SKU003,Baby Care,Store South,375.0,218.57,0.0,No discount,37
+2026-02-09,SKU003,Baby Care,Store West,375.0,218.57,0.1,1-10%,82
+2026-02-09,SKU004,Baby Care,Store North,455.0,287.35,0.15,11-20%,81
+2026-02-09,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,64
+2026-02-09,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,53
+2026-02-09,SKU005,Baby Care,Store North,115.0,69.66,0.05,1-10%,57
+2026-02-09,SKU005,Baby Care,Store South,115.0,69.66,0.25,21-30%,176
+2026-02-09,SKU005,Baby Care,Store West,115.0,69.66,0.25,21-30%,119
+2026-02-09,SKU006,Skincare,Store North,870.0,461.77,0.0,No discount,40
+2026-02-09,SKU006,Skincare,Store South,870.0,461.77,0.1,1-10%,63
+2026-02-09,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,37
+2026-02-09,SKU007,Skincare,Store North,130.0,87.23,0.15,11-20%,142
+2026-02-09,SKU007,Skincare,Store South,130.0,87.23,0.1,1-10%,108
+2026-02-09,SKU007,Skincare,Store West,130.0,87.23,0.05,1-10%,42
+2026-02-09,SKU008,Skincare,Store North,760.0,395.28,0.05,1-10%,63
+2026-02-09,SKU008,Skincare,Store South,760.0,395.28,0.3,21-30%,39
+2026-02-09,SKU008,Skincare,Store West,760.0,395.28,0.25,21-30%,38
+2026-02-09,SKU009,Skincare,Store North,440.0,250.59,0.3,21-30%,101
+2026-02-09,SKU009,Skincare,Store South,440.0,250.59,0.3,21-30%,116
+2026-02-09,SKU009,Skincare,Store West,440.0,250.59,0.05,1-10%,84
+2026-02-09,SKU010,Skincare,Store North,200.0,105.67,0.2,11-20%,92
+2026-02-09,SKU010,Skincare,Store South,200.0,105.67,0.25,21-30%,59
+2026-02-09,SKU010,Skincare,Store West,200.0,105.67,0.3,21-30%,101
+2026-02-09,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,61
+2026-02-09,SKU011,Snacks,Store South,270.0,168.6,0.2,11-20%,106
+2026-02-09,SKU011,Snacks,Store West,270.0,168.6,0.25,21-30%,60
+2026-02-09,SKU012,Snacks,Store North,315.0,179.3,0.05,1-10%,37
+2026-02-09,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,58
+2026-02-09,SKU012,Snacks,Store West,315.0,179.3,0.2,11-20%,123
+2026-02-09,SKU013,Snacks,Store North,280.0,149.95,0.25,21-30%,121
+2026-02-09,SKU013,Snacks,Store South,280.0,149.95,0.15,11-20%,59
+2026-02-09,SKU013,Snacks,Store West,280.0,149.95,0.2,11-20%,74
+2026-02-09,SKU014,Snacks,Store North,560.0,356.73,0.15,11-20%,76
+2026-02-09,SKU014,Snacks,Store South,560.0,356.73,0.05,1-10%,28
+2026-02-09,SKU014,Snacks,Store West,560.0,356.73,0.3,21-30%,64
+2026-02-09,SKU015,Snacks,Store North,885.0,492.29,0.2,11-20%,32
+2026-02-09,SKU015,Snacks,Store South,885.0,492.29,0.15,11-20%,60
+2026-02-09,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,46
+2026-02-09,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,46
+2026-02-09,SKU016,Beverages,Store South,195.0,123.47,0.2,11-20%,124
+2026-02-09,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,66
+2026-02-09,SKU017,Beverages,Store North,330.0,198.45,0.3,21-30%,136
+2026-02-09,SKU017,Beverages,Store South,330.0,198.45,0.05,1-10%,52
+2026-02-09,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,67
+2026-02-09,SKU018,Beverages,Store North,655.0,384.57,0.3,21-30%,86
+2026-02-09,SKU018,Beverages,Store South,655.0,384.57,0.2,11-20%,47
+2026-02-09,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,56
+2026-02-09,SKU019,Beverages,Store North,370.0,218.43,0.0,No discount,87
+2026-02-09,SKU019,Beverages,Store South,370.0,218.43,0.0,No discount,39
+2026-02-09,SKU019,Beverages,Store West,370.0,218.43,0.1,1-10%,75
+2026-02-09,SKU020,Beverages,Store North,445.0,231.45,0.05,1-10%,66
+2026-02-09,SKU020,Beverages,Store South,445.0,231.45,0.05,1-10%,83
+2026-02-09,SKU020,Beverages,Store West,445.0,231.45,0.15,11-20%,76
+2026-02-16,SKU001,Baby Care,Store North,885.0,584.93,0.1,1-10%,55
+2026-02-16,SKU001,Baby Care,Store South,885.0,584.93,0.3,21-30%,92
+2026-02-16,SKU001,Baby Care,Store West,885.0,584.93,0.2,11-20%,63
+2026-02-16,SKU002,Baby Care,Store North,490.0,327.79,0.25,21-30%,55
+2026-02-16,SKU002,Baby Care,Store South,490.0,327.79,0.25,21-30%,52
+2026-02-16,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,42
+2026-02-16,SKU003,Baby Care,Store North,375.0,218.57,0.0,No discount,58
+2026-02-16,SKU003,Baby Care,Store South,375.0,218.57,0.1,1-10%,88
+2026-02-16,SKU003,Baby Care,Store West,375.0,218.57,0.3,21-30%,95
+2026-02-16,SKU004,Baby Care,Store North,455.0,287.35,0.05,1-10%,64
+2026-02-16,SKU004,Baby Care,Store South,455.0,287.35,0.25,21-30%,92
+2026-02-16,SKU004,Baby Care,Store West,455.0,287.35,0.3,21-30%,150
+2026-02-16,SKU005,Baby Care,Store North,115.0,69.66,0.3,21-30%,155
+2026-02-16,SKU005,Baby Care,Store South,115.0,69.66,0.05,1-10%,87
+2026-02-16,SKU005,Baby Care,Store West,115.0,69.66,0.2,11-20%,171
+2026-02-16,SKU006,Skincare,Store North,870.0,461.77,0.2,11-20%,55
+2026-02-16,SKU006,Skincare,Store South,870.0,461.77,0.25,21-30%,73
+2026-02-16,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,58
+2026-02-16,SKU007,Skincare,Store North,130.0,87.23,0.05,1-10%,94
+2026-02-16,SKU007,Skincare,Store South,130.0,87.23,0.2,11-20%,122
+2026-02-16,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,172
+2026-02-16,SKU008,Skincare,Store North,760.0,395.28,0.05,1-10%,41
+2026-02-16,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,41
+2026-02-16,SKU008,Skincare,Store West,760.0,395.28,0.3,21-30%,49
+2026-02-16,SKU009,Skincare,Store North,440.0,250.59,0.3,21-30%,55
+2026-02-16,SKU009,Skincare,Store South,440.0,250.59,0.1,1-10%,57
+2026-02-16,SKU009,Skincare,Store West,440.0,250.59,0.3,21-30%,94
+2026-02-16,SKU010,Skincare,Store North,200.0,105.67,0.05,1-10%,80
+2026-02-16,SKU010,Skincare,Store South,200.0,105.67,0.3,21-30%,150
+2026-02-16,SKU010,Skincare,Store West,200.0,105.67,0.0,No discount,53
+2026-02-16,SKU011,Snacks,Store North,270.0,168.6,0.3,21-30%,141
+2026-02-16,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,38
+2026-02-16,SKU011,Snacks,Store West,270.0,168.6,0.15,11-20%,74
+2026-02-16,SKU012,Snacks,Store North,315.0,179.3,0.25,21-30%,100
+2026-02-16,SKU012,Snacks,Store South,315.0,179.3,0.05,1-10%,46
+2026-02-16,SKU012,Snacks,Store West,315.0,179.3,0.3,21-30%,100
+2026-02-16,SKU013,Snacks,Store North,280.0,149.95,0.1,1-10%,73
+2026-02-16,SKU013,Snacks,Store South,280.0,149.95,0.2,11-20%,111
+2026-02-16,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,59
+2026-02-16,SKU014,Snacks,Store North,560.0,356.73,0.3,21-30%,70
+2026-02-16,SKU014,Snacks,Store South,560.0,356.73,0.25,21-30%,65
+2026-02-16,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,33
+2026-02-16,SKU015,Snacks,Store North,885.0,492.29,0.0,No discount,69
+2026-02-16,SKU015,Snacks,Store South,885.0,492.29,0.25,21-30%,64
+2026-02-16,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,33
+2026-02-16,SKU016,Beverages,Store North,195.0,123.47,0.15,11-20%,117
+2026-02-16,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,92
+2026-02-16,SKU016,Beverages,Store West,195.0,123.47,0.25,21-30%,65
+2026-02-16,SKU017,Beverages,Store North,330.0,198.45,0.1,1-10%,83
+2026-02-16,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,69
+2026-02-16,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,106
+2026-02-16,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,87
+2026-02-16,SKU018,Beverages,Store South,655.0,384.57,0.05,1-10%,42
+2026-02-16,SKU018,Beverages,Store West,655.0,384.57,0.3,21-30%,70
+2026-02-16,SKU019,Beverages,Store North,370.0,218.43,0.2,11-20%,92
+2026-02-16,SKU019,Beverages,Store South,370.0,218.43,0.15,11-20%,88
+2026-02-16,SKU019,Beverages,Store West,370.0,218.43,0.25,21-30%,107
+2026-02-16,SKU020,Beverages,Store North,445.0,231.45,0.1,1-10%,39
+2026-02-16,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,49
+2026-02-16,SKU020,Beverages,Store West,445.0,231.45,0.0,No discount,46
+2026-02-23,SKU001,Baby Care,Store North,885.0,584.93,0.2,11-20%,69
+2026-02-23,SKU001,Baby Care,Store South,885.0,584.93,0.2,11-20%,64
+2026-02-23,SKU001,Baby Care,Store West,885.0,584.93,0.15,11-20%,26
+2026-02-23,SKU002,Baby Care,Store North,490.0,327.79,0.25,21-30%,110
+2026-02-23,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,67
+2026-02-23,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,45
+2026-02-23,SKU003,Baby Care,Store North,375.0,218.57,0.25,21-30%,64
+2026-02-23,SKU003,Baby Care,Store South,375.0,218.57,0.25,21-30%,61
+2026-02-23,SKU003,Baby Care,Store West,375.0,218.57,0.0,No discount,18
+2026-02-23,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,36
+2026-02-23,SKU004,Baby Care,Store South,455.0,287.35,0.25,21-30%,74
+2026-02-23,SKU004,Baby Care,Store West,455.0,287.35,0.1,1-10%,50
+2026-02-23,SKU005,Baby Care,Store North,115.0,69.66,0.25,21-30%,197
+2026-02-23,SKU005,Baby Care,Store South,115.0,69.66,0.25,21-30%,134
+2026-02-23,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,115
+2026-02-23,SKU006,Skincare,Store North,870.0,461.77,0.0,No discount,41
+2026-02-23,SKU006,Skincare,Store South,870.0,461.77,0.15,11-20%,57
+2026-02-23,SKU006,Skincare,Store West,870.0,461.77,0.1,1-10%,32
+2026-02-23,SKU007,Skincare,Store North,130.0,87.23,0.05,1-10%,82
+2026-02-23,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,81
+2026-02-23,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,93
+2026-02-23,SKU008,Skincare,Store North,760.0,395.28,0.15,11-20%,46
+2026-02-23,SKU008,Skincare,Store South,760.0,395.28,0.15,11-20%,38
+2026-02-23,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,38
+2026-02-23,SKU009,Skincare,Store North,440.0,250.59,0.15,11-20%,55
+2026-02-23,SKU009,Skincare,Store South,440.0,250.59,0.3,21-30%,39
+2026-02-23,SKU009,Skincare,Store West,440.0,250.59,0.2,11-20%,87
+2026-02-23,SKU010,Skincare,Store North,200.0,105.67,0.3,21-30%,124
+2026-02-23,SKU010,Skincare,Store South,200.0,105.67,0.3,21-30%,90
+2026-02-23,SKU010,Skincare,Store West,200.0,105.67,0.3,21-30%,104
+2026-02-23,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,60
+2026-02-23,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,65
+2026-02-23,SKU011,Snacks,Store West,270.0,168.6,0.25,21-30%,93
+2026-02-23,SKU012,Snacks,Store North,315.0,179.3,0.25,21-30%,82
+2026-02-23,SKU012,Snacks,Store South,315.0,179.3,0.2,11-20%,80
+2026-02-23,SKU012,Snacks,Store West,315.0,179.3,0.25,21-30%,118
+2026-02-23,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,83
+2026-02-23,SKU013,Snacks,Store South,280.0,149.95,0.1,1-10%,83
+2026-02-23,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,71
+2026-02-23,SKU014,Snacks,Store North,560.0,356.73,0.25,21-30%,79
+2026-02-23,SKU014,Snacks,Store South,560.0,356.73,0.25,21-30%,100
+2026-02-23,SKU014,Snacks,Store West,560.0,356.73,0.25,21-30%,71
+2026-02-23,SKU015,Snacks,Store North,885.0,492.29,0.25,21-30%,48
+2026-02-23,SKU015,Snacks,Store South,885.0,492.29,0.0,No discount,25
+2026-02-23,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,37
+2026-02-23,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,117
+2026-02-23,SKU016,Beverages,Store South,195.0,123.47,0.2,11-20%,142
+2026-02-23,SKU016,Beverages,Store West,195.0,123.47,0.3,21-30%,91
+2026-02-23,SKU017,Beverages,Store North,330.0,198.45,0.05,1-10%,65
+2026-02-23,SKU017,Beverages,Store South,330.0,198.45,0.3,21-30%,107
+2026-02-23,SKU017,Beverages,Store West,330.0,198.45,0.2,11-20%,134
+2026-02-23,SKU018,Beverages,Store North,655.0,384.57,0.0,No discount,38
+2026-02-23,SKU018,Beverages,Store South,655.0,384.57,0.25,21-30%,71
+2026-02-23,SKU018,Beverages,Store West,655.0,384.57,0.15,11-20%,77
+2026-02-23,SKU019,Beverages,Store North,370.0,218.43,0.2,11-20%,87
+2026-02-23,SKU019,Beverages,Store South,370.0,218.43,0.1,1-10%,43
+2026-02-23,SKU019,Beverages,Store West,370.0,218.43,0.3,21-30%,72
+2026-02-23,SKU020,Beverages,Store North,445.0,231.45,0.1,1-10%,57
+2026-02-23,SKU020,Beverages,Store South,445.0,231.45,0.3,21-30%,78
+2026-02-23,SKU020,Beverages,Store West,445.0,231.45,0.05,1-10%,52
+2026-03-02,SKU001,Baby Care,Store North,885.0,584.93,0.0,No discount,38
+2026-03-02,SKU001,Baby Care,Store South,885.0,584.93,0.2,11-20%,46
+2026-03-02,SKU001,Baby Care,Store West,885.0,584.93,0.2,11-20%,47
+2026-03-02,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,42
+2026-03-02,SKU002,Baby Care,Store South,490.0,327.79,0.2,11-20%,26
+2026-03-02,SKU002,Baby Care,Store West,490.0,327.79,0.25,21-30%,131
+2026-03-02,SKU003,Baby Care,Store North,375.0,218.57,0.0,No discount,59
+2026-03-02,SKU003,Baby Care,Store South,375.0,218.57,0.2,11-20%,71
+2026-03-02,SKU003,Baby Care,Store West,375.0,218.57,0.2,11-20%,57
+2026-03-02,SKU004,Baby Care,Store North,455.0,287.35,0.25,21-30%,93
+2026-03-02,SKU004,Baby Care,Store South,455.0,287.35,0.25,21-30%,56
+2026-03-02,SKU004,Baby Care,Store West,455.0,287.35,0.2,11-20%,63
+2026-03-02,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,60
+2026-03-02,SKU005,Baby Care,Store South,115.0,69.66,0.15,11-20%,123
+2026-03-02,SKU005,Baby Care,Store West,115.0,69.66,0.25,21-30%,135
+2026-03-02,SKU006,Skincare,Store North,870.0,461.77,0.2,11-20%,87
+2026-03-02,SKU006,Skincare,Store South,870.0,461.77,0.05,1-10%,22
+2026-03-02,SKU006,Skincare,Store West,870.0,461.77,0.25,21-30%,66
+2026-03-02,SKU007,Skincare,Store North,130.0,87.23,0.2,11-20%,155
+2026-03-02,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,78
+2026-03-02,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,133
+2026-03-02,SKU008,Skincare,Store North,760.0,395.28,0.25,21-30%,57
+2026-03-02,SKU008,Skincare,Store South,760.0,395.28,0.05,1-10%,46
+2026-03-02,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,43
+2026-03-02,SKU009,Skincare,Store North,440.0,250.59,0.0,No discount,65
+2026-03-02,SKU009,Skincare,Store South,440.0,250.59,0.2,11-20%,72
+2026-03-02,SKU009,Skincare,Store West,440.0,250.59,0.25,21-30%,66
+2026-03-02,SKU010,Skincare,Store North,200.0,105.67,0.1,1-10%,85
+2026-03-02,SKU010,Skincare,Store South,200.0,105.67,0.1,1-10%,85
+2026-03-02,SKU010,Skincare,Store West,200.0,105.67,0.15,11-20%,90
+2026-03-02,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,62
+2026-03-02,SKU011,Snacks,Store South,270.0,168.6,0.05,1-10%,103
+2026-03-02,SKU011,Snacks,Store West,270.0,168.6,0.0,No discount,58
+2026-03-02,SKU012,Snacks,Store North,315.0,179.3,0.05,1-10%,66
+2026-03-02,SKU012,Snacks,Store South,315.0,179.3,0.2,11-20%,53
+2026-03-02,SKU012,Snacks,Store West,315.0,179.3,0.1,1-10%,41
+2026-03-02,SKU013,Snacks,Store North,280.0,149.95,0.05,1-10%,89
+2026-03-02,SKU013,Snacks,Store South,280.0,149.95,0.0,No discount,79
+2026-03-02,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,59
+2026-03-02,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,73
+2026-03-02,SKU014,Snacks,Store South,560.0,356.73,0.25,21-30%,102
+2026-03-02,SKU014,Snacks,Store West,560.0,356.73,0.25,21-30%,91
+2026-03-02,SKU015,Snacks,Store North,885.0,492.29,0.0,No discount,41
+2026-03-02,SKU015,Snacks,Store South,885.0,492.29,0.0,No discount,25
+2026-03-02,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,47
+2026-03-02,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,113
+2026-03-02,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,65
+2026-03-02,SKU016,Beverages,Store West,195.0,123.47,0.2,11-20%,116
+2026-03-02,SKU017,Beverages,Store North,330.0,198.45,0.2,11-20%,122
+2026-03-02,SKU017,Beverages,Store South,330.0,198.45,0.15,11-20%,64
+2026-03-02,SKU017,Beverages,Store West,330.0,198.45,0.05,1-10%,30
+2026-03-02,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,25
+2026-03-02,SKU018,Beverages,Store South,655.0,384.57,0.15,11-20%,48
+2026-03-02,SKU018,Beverages,Store West,655.0,384.57,0.2,11-20%,34
+2026-03-02,SKU019,Beverages,Store North,370.0,218.43,0.3,21-30%,104
+2026-03-02,SKU019,Beverages,Store South,370.0,218.43,0.0,No discount,61
+2026-03-02,SKU019,Beverages,Store West,370.0,218.43,0.05,1-10%,81
+2026-03-02,SKU020,Beverages,Store North,445.0,231.45,0.3,21-30%,74
+2026-03-02,SKU020,Beverages,Store South,445.0,231.45,0.3,21-30%,90
+2026-03-02,SKU020,Beverages,Store West,445.0,231.45,0.05,1-10%,58
+2026-03-09,SKU001,Baby Care,Store North,885.0,584.93,0.3,21-30%,70
+2026-03-09,SKU001,Baby Care,Store South,885.0,584.93,0.15,11-20%,59
+2026-03-09,SKU001,Baby Care,Store West,885.0,584.93,0.25,21-30%,55
+2026-03-09,SKU002,Baby Care,Store North,490.0,327.79,0.1,1-10%,59
+2026-03-09,SKU002,Baby Care,Store South,490.0,327.79,0.3,21-30%,110
+2026-03-09,SKU002,Baby Care,Store West,490.0,327.79,0.3,21-30%,76
+2026-03-09,SKU003,Baby Care,Store North,375.0,218.57,0.15,11-20%,71
+2026-03-09,SKU003,Baby Care,Store South,375.0,218.57,0.3,21-30%,129
+2026-03-09,SKU003,Baby Care,Store West,375.0,218.57,0.0,No discount,73
+2026-03-09,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,44
+2026-03-09,SKU004,Baby Care,Store South,455.0,287.35,0.3,21-30%,98
+2026-03-09,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,62
+2026-03-09,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,98
+2026-03-09,SKU005,Baby Care,Store South,115.0,69.66,0.05,1-10%,109
+2026-03-09,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,99
+2026-03-09,SKU006,Skincare,Store North,870.0,461.77,0.2,11-20%,9
+2026-03-09,SKU006,Skincare,Store South,870.0,461.77,0.25,21-30%,66
+2026-03-09,SKU006,Skincare,Store West,870.0,461.77,0.2,11-20%,68
+2026-03-09,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,75
+2026-03-09,SKU007,Skincare,Store South,130.0,87.23,0.2,11-20%,107
+2026-03-09,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,103
+2026-03-09,SKU008,Skincare,Store North,760.0,395.28,0.25,21-30%,82
+2026-03-09,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,70
+2026-03-09,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,44
+2026-03-09,SKU009,Skincare,Store North,440.0,250.59,0.0,No discount,73
+2026-03-09,SKU009,Skincare,Store South,440.0,250.59,0.15,11-20%,98
+2026-03-09,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,40
+2026-03-09,SKU010,Skincare,Store North,200.0,105.67,0.1,1-10%,88
+2026-03-09,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,102
+2026-03-09,SKU010,Skincare,Store West,200.0,105.67,0.0,No discount,120
+2026-03-09,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,75
+2026-03-09,SKU011,Snacks,Store South,270.0,168.6,0.2,11-20%,73
+2026-03-09,SKU011,Snacks,Store West,270.0,168.6,0.0,No discount,48
+2026-03-09,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,113
+2026-03-09,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,63
+2026-03-09,SKU012,Snacks,Store West,315.0,179.3,0.3,21-30%,102
+2026-03-09,SKU013,Snacks,Store North,280.0,149.95,0.05,1-10%,75
+2026-03-09,SKU013,Snacks,Store South,280.0,149.95,0.0,No discount,50
+2026-03-09,SKU013,Snacks,Store West,280.0,149.95,0.05,1-10%,45
+2026-03-09,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,42
+2026-03-09,SKU014,Snacks,Store South,560.0,356.73,0.2,11-20%,56
+2026-03-09,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,60
+2026-03-09,SKU015,Snacks,Store North,885.0,492.29,0.2,11-20%,32
+2026-03-09,SKU015,Snacks,Store South,885.0,492.29,0.1,1-10%,45
+2026-03-09,SKU015,Snacks,Store West,885.0,492.29,0.3,21-30%,50
+2026-03-09,SKU016,Beverages,Store North,195.0,123.47,0.1,1-10%,75
+2026-03-09,SKU016,Beverages,Store South,195.0,123.47,0.3,21-30%,176
+2026-03-09,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,82
+2026-03-09,SKU017,Beverages,Store North,330.0,198.45,0.3,21-30%,135
+2026-03-09,SKU017,Beverages,Store South,330.0,198.45,0.25,21-30%,70
+2026-03-09,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,121
+2026-03-09,SKU018,Beverages,Store North,655.0,384.57,0.25,21-30%,52
+2026-03-09,SKU018,Beverages,Store South,655.0,384.57,0.0,No discount,48
+2026-03-09,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,52
+2026-03-09,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,99
+2026-03-09,SKU019,Beverages,Store South,370.0,218.43,0.05,1-10%,64
+2026-03-09,SKU019,Beverages,Store West,370.0,218.43,0.15,11-20%,79
+2026-03-09,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,45
+2026-03-09,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,46
+2026-03-09,SKU020,Beverages,Store West,445.0,231.45,0.1,1-10%,72
+2026-03-16,SKU001,Baby Care,Store North,885.0,584.93,0.0,No discount,43
+2026-03-16,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,30
+2026-03-16,SKU001,Baby Care,Store West,885.0,584.93,0.3,21-30%,64
+2026-03-16,SKU002,Baby Care,Store North,490.0,327.79,0.3,21-30%,96
+2026-03-16,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,52
+2026-03-16,SKU002,Baby Care,Store West,490.0,327.79,0.15,11-20%,62
+2026-03-16,SKU003,Baby Care,Store North,375.0,218.57,0.05,1-10%,70
+2026-03-16,SKU003,Baby Care,Store South,375.0,218.57,0.25,21-30%,74
+2026-03-16,SKU003,Baby Care,Store West,375.0,218.57,0.05,1-10%,39
+2026-03-16,SKU004,Baby Care,Store North,455.0,287.35,0.3,21-30%,92
+2026-03-16,SKU004,Baby Care,Store South,455.0,287.35,0.05,1-10%,63
+2026-03-16,SKU004,Baby Care,Store West,455.0,287.35,0.25,21-30%,101
+2026-03-16,SKU005,Baby Care,Store North,115.0,69.66,0.05,1-10%,101
+2026-03-16,SKU005,Baby Care,Store South,115.0,69.66,0.0,No discount,101
+2026-03-16,SKU005,Baby Care,Store West,115.0,69.66,0.2,11-20%,140
+2026-03-16,SKU006,Skincare,Store North,870.0,461.77,0.15,11-20%,56
+2026-03-16,SKU006,Skincare,Store South,870.0,461.77,0.0,No discount,44
+2026-03-16,SKU006,Skincare,Store West,870.0,461.77,0.15,11-20%,38
+2026-03-16,SKU007,Skincare,Store North,130.0,87.23,0.1,1-10%,75
+2026-03-16,SKU007,Skincare,Store South,130.0,87.23,0.3,21-30%,163
+2026-03-16,SKU007,Skincare,Store West,130.0,87.23,0.05,1-10%,76
+2026-03-16,SKU008,Skincare,Store North,760.0,395.28,0.0,No discount,32
+2026-03-16,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,33
+2026-03-16,SKU008,Skincare,Store West,760.0,395.28,0.1,1-10%,42
+2026-03-16,SKU009,Skincare,Store North,440.0,250.59,0.1,1-10%,75
+2026-03-16,SKU009,Skincare,Store South,440.0,250.59,0.15,11-20%,44
+2026-03-16,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,83
+2026-03-16,SKU010,Skincare,Store North,200.0,105.67,0.2,11-20%,152
+2026-03-16,SKU010,Skincare,Store South,200.0,105.67,0.1,1-10%,86
+2026-03-16,SKU010,Skincare,Store West,200.0,105.67,0.25,21-30%,131
+2026-03-16,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,29
+2026-03-16,SKU011,Snacks,Store South,270.0,168.6,0.25,21-30%,85
+2026-03-16,SKU011,Snacks,Store West,270.0,168.6,0.3,21-30%,107
+2026-03-16,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,89
+2026-03-16,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,59
+2026-03-16,SKU012,Snacks,Store West,315.0,179.3,0.05,1-10%,49
+2026-03-16,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,71
+2026-03-16,SKU013,Snacks,Store South,280.0,149.95,0.2,11-20%,88
+2026-03-16,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,69
+2026-03-16,SKU014,Snacks,Store North,560.0,356.73,0.0,No discount,34
+2026-03-16,SKU014,Snacks,Store South,560.0,356.73,0.3,21-30%,91
+2026-03-16,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,38
+2026-03-16,SKU015,Snacks,Store North,885.0,492.29,0.1,1-10%,51
+2026-03-16,SKU015,Snacks,Store South,885.0,492.29,0.25,21-30%,65
+2026-03-16,SKU015,Snacks,Store West,885.0,492.29,0.15,11-20%,60
+2026-03-16,SKU016,Beverages,Store North,195.0,123.47,0.15,11-20%,73
+2026-03-16,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,70
+2026-03-16,SKU016,Beverages,Store West,195.0,123.47,0.05,1-10%,90
+2026-03-16,SKU017,Beverages,Store North,330.0,198.45,0.05,1-10%,59
+2026-03-16,SKU017,Beverages,Store South,330.0,198.45,0.05,1-10%,49
+2026-03-16,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,37
+2026-03-16,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,46
+2026-03-16,SKU018,Beverages,Store South,655.0,384.57,0.1,1-10%,53
+2026-03-16,SKU018,Beverages,Store West,655.0,384.57,0.3,21-30%,64
+2026-03-16,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,71
+2026-03-16,SKU019,Beverages,Store South,370.0,218.43,0.15,11-20%,117
+2026-03-16,SKU019,Beverages,Store West,370.0,218.43,0.15,11-20%,60
+2026-03-16,SKU020,Beverages,Store North,445.0,231.45,0.05,1-10%,53
+2026-03-16,SKU020,Beverages,Store South,445.0,231.45,0.25,21-30%,63
+2026-03-16,SKU020,Beverages,Store West,445.0,231.45,0.0,No discount,44
+2026-03-23,SKU001,Baby Care,Store North,885.0,584.93,0.15,11-20%,43
+2026-03-23,SKU001,Baby Care,Store South,885.0,584.93,0.1,1-10%,64
+2026-03-23,SKU001,Baby Care,Store West,885.0,584.93,0.3,21-30%,68
+2026-03-23,SKU002,Baby Care,Store North,490.0,327.79,0.25,21-30%,83
+2026-03-23,SKU002,Baby Care,Store South,490.0,327.79,0.3,21-30%,85
+2026-03-23,SKU002,Baby Care,Store West,490.0,327.79,0.15,11-20%,105
+2026-03-23,SKU003,Baby Care,Store North,375.0,218.57,0.05,1-10%,58
+2026-03-23,SKU003,Baby Care,Store South,375.0,218.57,0.0,No discount,68
+2026-03-23,SKU003,Baby Care,Store West,375.0,218.57,0.1,1-10%,64
+2026-03-23,SKU004,Baby Care,Store North,455.0,287.35,0.15,11-20%,92
+2026-03-23,SKU004,Baby Care,Store South,455.0,287.35,0.25,21-30%,67
+2026-03-23,SKU004,Baby Care,Store West,455.0,287.35,0.25,21-30%,82
+2026-03-23,SKU005,Baby Care,Store North,115.0,69.66,0.3,21-30%,107
+2026-03-23,SKU005,Baby Care,Store South,115.0,69.66,0.2,11-20%,129
+2026-03-23,SKU005,Baby Care,Store West,115.0,69.66,0.2,11-20%,135
+2026-03-23,SKU006,Skincare,Store North,870.0,461.77,0.0,No discount,42
+2026-03-23,SKU006,Skincare,Store South,870.0,461.77,0.1,1-10%,82
+2026-03-23,SKU006,Skincare,Store West,870.0,461.77,0.15,11-20%,59
+2026-03-23,SKU007,Skincare,Store North,130.0,87.23,0.15,11-20%,121
+2026-03-23,SKU007,Skincare,Store South,130.0,87.23,0.2,11-20%,163
+2026-03-23,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,135
+2026-03-23,SKU008,Skincare,Store North,760.0,395.28,0.0,No discount,38
+2026-03-23,SKU008,Skincare,Store South,760.0,395.28,0.05,1-10%,51
+2026-03-23,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,40
+2026-03-23,SKU009,Skincare,Store North,440.0,250.59,0.25,21-30%,77
+2026-03-23,SKU009,Skincare,Store South,440.0,250.59,0.0,No discount,47
+2026-03-23,SKU009,Skincare,Store West,440.0,250.59,0.3,21-30%,57
+2026-03-23,SKU010,Skincare,Store North,200.0,105.67,0.0,No discount,60
+2026-03-23,SKU010,Skincare,Store South,200.0,105.67,0.3,21-30%,141
+2026-03-23,SKU010,Skincare,Store West,200.0,105.67,0.25,21-30%,95
+2026-03-23,SKU011,Snacks,Store North,270.0,168.6,0.15,11-20%,83
+2026-03-23,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,69
+2026-03-23,SKU011,Snacks,Store West,270.0,168.6,0.05,1-10%,48
+2026-03-23,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,75
+2026-03-23,SKU012,Snacks,Store South,315.0,179.3,0.05,1-10%,69
+2026-03-23,SKU012,Snacks,Store West,315.0,179.3,0.25,21-30%,63
+2026-03-23,SKU013,Snacks,Store North,280.0,149.95,0.3,21-30%,106
+2026-03-23,SKU013,Snacks,Store South,280.0,149.95,0.0,No discount,63
+2026-03-23,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,12
+2026-03-23,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,81
+2026-03-23,SKU014,Snacks,Store South,560.0,356.73,0.0,No discount,43
+2026-03-23,SKU014,Snacks,Store West,560.0,356.73,0.15,11-20%,41
+2026-03-23,SKU015,Snacks,Store North,885.0,492.29,0.05,1-10%,57
+2026-03-23,SKU015,Snacks,Store South,885.0,492.29,0.25,21-30%,59
+2026-03-23,SKU015,Snacks,Store West,885.0,492.29,0.25,21-30%,60
+2026-03-23,SKU016,Beverages,Store North,195.0,123.47,0.1,1-10%,93
+2026-03-23,SKU016,Beverages,Store South,195.0,123.47,0.3,21-30%,113
+2026-03-23,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,88
+2026-03-23,SKU017,Beverages,Store North,330.0,198.45,0.0,No discount,54
+2026-03-23,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,73
+2026-03-23,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,64
+2026-03-23,SKU018,Beverages,Store North,655.0,384.57,0.0,No discount,50
+2026-03-23,SKU018,Beverages,Store South,655.0,384.57,0.05,1-10%,48
+2026-03-23,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,58
+2026-03-23,SKU019,Beverages,Store North,370.0,218.43,0.0,No discount,41
+2026-03-23,SKU019,Beverages,Store South,370.0,218.43,0.1,1-10%,45
+2026-03-23,SKU019,Beverages,Store West,370.0,218.43,0.05,1-10%,52
+2026-03-23,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,42
+2026-03-23,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,57
+2026-03-23,SKU020,Beverages,Store West,445.0,231.45,0.2,11-20%,59
+2026-03-30,SKU001,Baby Care,Store North,885.0,584.93,0.2,11-20%,71
+2026-03-30,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,67
+2026-03-30,SKU001,Baby Care,Store West,885.0,584.93,0.2,11-20%,58
+2026-03-30,SKU002,Baby Care,Store North,490.0,327.79,0.05,1-10%,46
+2026-03-30,SKU002,Baby Care,Store South,490.0,327.79,0.2,11-20%,66
+2026-03-30,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,40
+2026-03-30,SKU003,Baby Care,Store North,375.0,218.57,0.3,21-30%,101
+2026-03-30,SKU003,Baby Care,Store South,375.0,218.57,0.2,11-20%,60
+2026-03-30,SKU003,Baby Care,Store West,375.0,218.57,0.2,11-20%,99
+2026-03-30,SKU004,Baby Care,Store North,455.0,287.35,0.3,21-30%,69
+2026-03-30,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,57
+2026-03-30,SKU004,Baby Care,Store West,455.0,287.35,0.25,21-30%,81
+2026-03-30,SKU005,Baby Care,Store North,115.0,69.66,0.15,11-20%,65
+2026-03-30,SKU005,Baby Care,Store South,115.0,69.66,0.3,21-30%,201
+2026-03-30,SKU005,Baby Care,Store West,115.0,69.66,0.2,11-20%,173
+2026-03-30,SKU006,Skincare,Store North,870.0,461.77,0.1,1-10%,75
+2026-03-30,SKU006,Skincare,Store South,870.0,461.77,0.0,No discount,43
+2026-03-30,SKU006,Skincare,Store West,870.0,461.77,0.05,1-10%,52
+2026-03-30,SKU007,Skincare,Store North,130.0,87.23,0.3,21-30%,146
+2026-03-30,SKU007,Skincare,Store South,130.0,87.23,0.15,11-20%,129
+2026-03-30,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,133
+2026-03-30,SKU008,Skincare,Store North,760.0,395.28,0.1,1-10%,26
+2026-03-30,SKU008,Skincare,Store South,760.0,395.28,0.25,21-30%,77
+2026-03-30,SKU008,Skincare,Store West,760.0,395.28,0.15,11-20%,51
+2026-03-30,SKU009,Skincare,Store North,440.0,250.59,0.2,11-20%,54
+2026-03-30,SKU009,Skincare,Store South,440.0,250.59,0.05,1-10%,78
+2026-03-30,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,71
+2026-03-30,SKU010,Skincare,Store North,200.0,105.67,0.3,21-30%,72
+2026-03-30,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,53
+2026-03-30,SKU010,Skincare,Store West,200.0,105.67,0.1,1-10%,85
+2026-03-30,SKU011,Snacks,Store North,270.0,168.6,0.1,1-10%,94
+2026-03-30,SKU011,Snacks,Store South,270.0,168.6,0.3,21-30%,85
+2026-03-30,SKU011,Snacks,Store West,270.0,168.6,0.1,1-10%,46
+2026-03-30,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,32
+2026-03-30,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,46
+2026-03-30,SKU012,Snacks,Store West,315.0,179.3,0.0,No discount,36
+2026-03-30,SKU013,Snacks,Store North,280.0,149.95,0.05,1-10%,68
+2026-03-30,SKU013,Snacks,Store South,280.0,149.95,0.2,11-20%,90
+2026-03-30,SKU013,Snacks,Store West,280.0,149.95,0.05,1-10%,58
+2026-03-30,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,65
+2026-03-30,SKU014,Snacks,Store South,560.0,356.73,0.1,1-10%,49
+2026-03-30,SKU014,Snacks,Store West,560.0,356.73,0.3,21-30%,48
+2026-03-30,SKU015,Snacks,Store North,885.0,492.29,0.25,21-30%,58
+2026-03-30,SKU015,Snacks,Store South,885.0,492.29,0.25,21-30%,39
+2026-03-30,SKU015,Snacks,Store West,885.0,492.29,0.1,1-10%,39
+2026-03-30,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,68
+2026-03-30,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,67
+2026-03-30,SKU016,Beverages,Store West,195.0,123.47,0.25,21-30%,125
+2026-03-30,SKU017,Beverages,Store North,330.0,198.45,0.0,No discount,54
+2026-03-30,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,53
+2026-03-30,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,38
+2026-03-30,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,36
+2026-03-30,SKU018,Beverages,Store South,655.0,384.57,0.3,21-30%,82
+2026-03-30,SKU018,Beverages,Store West,655.0,384.57,0.25,21-30%,63
+2026-03-30,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,153
+2026-03-30,SKU019,Beverages,Store South,370.0,218.43,0.3,21-30%,59
+2026-03-30,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,65
+2026-03-30,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,30
+2026-03-30,SKU020,Beverages,Store South,445.0,231.45,0.3,21-30%,111
+2026-03-30,SKU020,Beverages,Store West,445.0,231.45,0.15,11-20%,70
+2026-04-06,SKU001,Baby Care,Store North,885.0,584.93,0.15,11-20%,32
+2026-04-06,SKU001,Baby Care,Store South,885.0,584.93,0.2,11-20%,65
+2026-04-06,SKU001,Baby Care,Store West,885.0,584.93,0.0,No discount,30
+2026-04-06,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,38
+2026-04-06,SKU002,Baby Care,Store South,490.0,327.79,0.2,11-20%,54
+2026-04-06,SKU002,Baby Care,Store West,490.0,327.79,0.1,1-10%,47
+2026-04-06,SKU003,Baby Care,Store North,375.0,218.57,0.2,11-20%,85
+2026-04-06,SKU003,Baby Care,Store South,375.0,218.57,0.3,21-30%,95
+2026-04-06,SKU003,Baby Care,Store West,375.0,218.57,0.05,1-10%,45
+2026-04-06,SKU004,Baby Care,Store North,455.0,287.35,0.15,11-20%,76
+2026-04-06,SKU004,Baby Care,Store South,455.0,287.35,0.1,1-10%,47
+2026-04-06,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,59
+2026-04-06,SKU005,Baby Care,Store North,115.0,69.66,0.25,21-30%,143
+2026-04-06,SKU005,Baby Care,Store South,115.0,69.66,0.05,1-10%,133
+2026-04-06,SKU005,Baby Care,Store West,115.0,69.66,0.05,1-10%,72
+2026-04-06,SKU006,Skincare,Store North,870.0,461.77,0.05,1-10%,47
+2026-04-06,SKU006,Skincare,Store South,870.0,461.77,0.15,11-20%,40
+2026-04-06,SKU006,Skincare,Store West,870.0,461.77,0.05,1-10%,22
+2026-04-06,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,99
+2026-04-06,SKU007,Skincare,Store South,130.0,87.23,0.05,1-10%,111
+2026-04-06,SKU007,Skincare,Store West,130.0,87.23,0.25,21-30%,179
+2026-04-06,SKU008,Skincare,Store North,760.0,395.28,0.3,21-30%,77
+2026-04-06,SKU008,Skincare,Store South,760.0,395.28,0.25,21-30%,72
+2026-04-06,SKU008,Skincare,Store West,760.0,395.28,0.2,11-20%,52
+2026-04-06,SKU009,Skincare,Store North,440.0,250.59,0.15,11-20%,53
+2026-04-06,SKU009,Skincare,Store South,440.0,250.59,0.0,No discount,46
+2026-04-06,SKU009,Skincare,Store West,440.0,250.59,0.25,21-30%,53
+2026-04-06,SKU010,Skincare,Store North,200.0,105.67,0.0,No discount,52
+2026-04-06,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,62
+2026-04-06,SKU010,Skincare,Store West,200.0,105.67,0.3,21-30%,113
+2026-04-06,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,136
+2026-04-06,SKU011,Snacks,Store South,270.0,168.6,0.05,1-10%,79
+2026-04-06,SKU011,Snacks,Store West,270.0,168.6,0.1,1-10%,81
+2026-04-06,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,88
+2026-04-06,SKU012,Snacks,Store South,315.0,179.3,0.0,No discount,53
+2026-04-06,SKU012,Snacks,Store West,315.0,179.3,0.25,21-30%,98
+2026-04-06,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,75
+2026-04-06,SKU013,Snacks,Store South,280.0,149.95,0.05,1-10%,98
+2026-04-06,SKU013,Snacks,Store West,280.0,149.95,0.2,11-20%,101
+2026-04-06,SKU014,Snacks,Store North,560.0,356.73,0.25,21-30%,80
+2026-04-06,SKU014,Snacks,Store South,560.0,356.73,0.1,1-10%,74
+2026-04-06,SKU014,Snacks,Store West,560.0,356.73,0.15,11-20%,91
+2026-04-06,SKU015,Snacks,Store North,885.0,492.29,0.05,1-10%,38
+2026-04-06,SKU015,Snacks,Store South,885.0,492.29,0.2,11-20%,40
+2026-04-06,SKU015,Snacks,Store West,885.0,492.29,0.3,21-30%,51
+2026-04-06,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,77
+2026-04-06,SKU016,Beverages,Store South,195.0,123.47,0.25,21-30%,132
+2026-04-06,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,63
+2026-04-06,SKU017,Beverages,Store North,330.0,198.45,0.3,21-30%,97
+2026-04-06,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,44
+2026-04-06,SKU017,Beverages,Store West,330.0,198.45,0.15,11-20%,47
+2026-04-06,SKU018,Beverages,Store North,655.0,384.57,0.05,1-10%,60
+2026-04-06,SKU018,Beverages,Store South,655.0,384.57,0.25,21-30%,74
+2026-04-06,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,59
+2026-04-06,SKU019,Beverages,Store North,370.0,218.43,0.1,1-10%,45
+2026-04-06,SKU019,Beverages,Store South,370.0,218.43,0.2,11-20%,128
+2026-04-06,SKU019,Beverages,Store West,370.0,218.43,0.15,11-20%,93
+2026-04-06,SKU020,Beverages,Store North,445.0,231.45,0.2,11-20%,81
+2026-04-06,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,51
+2026-04-06,SKU020,Beverages,Store West,445.0,231.45,0.25,21-30%,59
+2026-04-13,SKU001,Baby Care,Store North,885.0,584.93,0.25,21-30%,104
+2026-04-13,SKU001,Baby Care,Store South,885.0,584.93,0.25,21-30%,70
+2026-04-13,SKU001,Baby Care,Store West,885.0,584.93,0.3,21-30%,64
+2026-04-13,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,59
+2026-04-13,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,63
+2026-04-13,SKU002,Baby Care,Store West,490.0,327.79,0.05,1-10%,88
+2026-04-13,SKU003,Baby Care,Store North,375.0,218.57,0.0,No discount,45
+2026-04-13,SKU003,Baby Care,Store South,375.0,218.57,0.2,11-20%,99
+2026-04-13,SKU003,Baby Care,Store West,375.0,218.57,0.0,No discount,81
+2026-04-13,SKU004,Baby Care,Store North,455.0,287.35,0.05,1-10%,54
+2026-04-13,SKU004,Baby Care,Store South,455.0,287.35,0.15,11-20%,76
+2026-04-13,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,37
+2026-04-13,SKU005,Baby Care,Store North,115.0,69.66,0.1,1-10%,67
+2026-04-13,SKU005,Baby Care,Store South,115.0,69.66,0.1,1-10%,18
+2026-04-13,SKU005,Baby Care,Store West,115.0,69.66,0.3,21-30%,97
+2026-04-13,SKU006,Skincare,Store North,870.0,461.77,0.1,1-10%,44
+2026-04-13,SKU006,Skincare,Store South,870.0,461.77,0.05,1-10%,35
+2026-04-13,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,48
+2026-04-13,SKU007,Skincare,Store North,130.0,87.23,0.15,11-20%,90
+2026-04-13,SKU007,Skincare,Store South,130.0,87.23,0.1,1-10%,143
+2026-04-13,SKU007,Skincare,Store West,130.0,87.23,0.25,21-30%,170
+2026-04-13,SKU008,Skincare,Store North,760.0,395.28,0.15,11-20%,93
+2026-04-13,SKU008,Skincare,Store South,760.0,395.28,0.25,21-30%,57
+2026-04-13,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,19
+2026-04-13,SKU009,Skincare,Store North,440.0,250.59,0.0,No discount,57
+2026-04-13,SKU009,Skincare,Store South,440.0,250.59,0.0,No discount,62
+2026-04-13,SKU009,Skincare,Store West,440.0,250.59,0.25,21-30%,62
+2026-04-13,SKU010,Skincare,Store North,200.0,105.67,0.1,1-10%,125
+2026-04-13,SKU010,Skincare,Store South,200.0,105.67,0.3,21-30%,129
+2026-04-13,SKU010,Skincare,Store West,200.0,105.67,0.2,11-20%,100
+2026-04-13,SKU011,Snacks,Store North,270.0,168.6,0.1,1-10%,54
+2026-04-13,SKU011,Snacks,Store South,270.0,168.6,0.15,11-20%,89
+2026-04-13,SKU011,Snacks,Store West,270.0,168.6,0.1,1-10%,72
+2026-04-13,SKU012,Snacks,Store North,315.0,179.3,0.1,1-10%,65
+2026-04-13,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,55
+2026-04-13,SKU012,Snacks,Store West,315.0,179.3,0.0,No discount,12
+2026-04-13,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,78
+2026-04-13,SKU013,Snacks,Store South,280.0,149.95,0.05,1-10%,24
+2026-04-13,SKU013,Snacks,Store West,280.0,149.95,0.2,11-20%,95
+2026-04-13,SKU014,Snacks,Store North,560.0,356.73,0.15,11-20%,43
+2026-04-13,SKU014,Snacks,Store South,560.0,356.73,0.1,1-10%,76
+2026-04-13,SKU014,Snacks,Store West,560.0,356.73,0.05,1-10%,68
+2026-04-13,SKU015,Snacks,Store North,885.0,492.29,0.05,1-10%,57
+2026-04-13,SKU015,Snacks,Store South,885.0,492.29,0.1,1-10%,40
+2026-04-13,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,45
+2026-04-13,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,96
+2026-04-13,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,58
+2026-04-13,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,40
+2026-04-13,SKU017,Beverages,Store North,330.0,198.45,0.1,1-10%,75
+2026-04-13,SKU017,Beverages,Store South,330.0,198.45,0.05,1-10%,50
+2026-04-13,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,91
+2026-04-13,SKU018,Beverages,Store North,655.0,384.57,0.0,No discount,30
+2026-04-13,SKU018,Beverages,Store South,655.0,384.57,0.2,11-20%,32
+2026-04-13,SKU018,Beverages,Store West,655.0,384.57,0.3,21-30%,81
+2026-04-13,SKU019,Beverages,Store North,370.0,218.43,0.0,No discount,32
+2026-04-13,SKU019,Beverages,Store South,370.0,218.43,0.3,21-30%,103
+2026-04-13,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,79
+2026-04-13,SKU020,Beverages,Store North,445.0,231.45,0.3,21-30%,112
+2026-04-13,SKU020,Beverages,Store South,445.0,231.45,0.15,11-20%,26
+2026-04-13,SKU020,Beverages,Store West,445.0,231.45,0.1,1-10%,55
+2026-04-20,SKU001,Baby Care,Store North,885.0,584.93,0.0,No discount,43
+2026-04-20,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,53
+2026-04-20,SKU001,Baby Care,Store West,885.0,584.93,0.15,11-20%,60
+2026-04-20,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,63
+2026-04-20,SKU002,Baby Care,Store South,490.0,327.79,0.0,No discount,68
+2026-04-20,SKU002,Baby Care,Store West,490.0,327.79,0.25,21-30%,91
+2026-04-20,SKU003,Baby Care,Store North,375.0,218.57,0.0,No discount,61
+2026-04-20,SKU003,Baby Care,Store South,375.0,218.57,0.1,1-10%,68
+2026-04-20,SKU003,Baby Care,Store West,375.0,218.57,0.3,21-30%,81
+2026-04-20,SKU004,Baby Care,Store North,455.0,287.35,0.25,21-30%,101
+2026-04-20,SKU004,Baby Care,Store South,455.0,287.35,0.25,21-30%,90
+2026-04-20,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,36
+2026-04-20,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,93
+2026-04-20,SKU005,Baby Care,Store South,115.0,69.66,0.2,11-20%,118
+2026-04-20,SKU005,Baby Care,Store West,115.0,69.66,0.25,21-30%,92
+2026-04-20,SKU006,Skincare,Store North,870.0,461.77,0.2,11-20%,66
+2026-04-20,SKU006,Skincare,Store South,870.0,461.77,0.3,21-30%,66
+2026-04-20,SKU006,Skincare,Store West,870.0,461.77,0.05,1-10%,40
+2026-04-20,SKU007,Skincare,Store North,130.0,87.23,0.3,21-30%,138
+2026-04-20,SKU007,Skincare,Store South,130.0,87.23,0.25,21-30%,152
+2026-04-20,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,124
+2026-04-20,SKU008,Skincare,Store North,760.0,395.28,0.15,11-20%,71
+2026-04-20,SKU008,Skincare,Store South,760.0,395.28,0.05,1-10%,44
+2026-04-20,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,31
+2026-04-20,SKU009,Skincare,Store North,440.0,250.59,0.3,21-30%,55
+2026-04-20,SKU009,Skincare,Store South,440.0,250.59,0.3,21-30%,75
+2026-04-20,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,30
+2026-04-20,SKU010,Skincare,Store North,200.0,105.67,0.0,No discount,41
+2026-04-20,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,96
+2026-04-20,SKU010,Skincare,Store West,200.0,105.67,0.0,No discount,87
+2026-04-20,SKU011,Snacks,Store North,270.0,168.6,0.15,11-20%,92
+2026-04-20,SKU011,Snacks,Store South,270.0,168.6,0.1,1-10%,95
+2026-04-20,SKU011,Snacks,Store West,270.0,168.6,0.3,21-30%,100
+2026-04-20,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,86
+2026-04-20,SKU012,Snacks,Store South,315.0,179.3,0.05,1-10%,72
+2026-04-20,SKU012,Snacks,Store West,315.0,179.3,0.15,11-20%,94
+2026-04-20,SKU013,Snacks,Store North,280.0,149.95,0.25,21-30%,82
+2026-04-20,SKU013,Snacks,Store South,280.0,149.95,0.15,11-20%,74
+2026-04-20,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,54
+2026-04-20,SKU014,Snacks,Store North,560.0,356.73,0.3,21-30%,94
+2026-04-20,SKU014,Snacks,Store South,560.0,356.73,0.15,11-20%,83
+2026-04-20,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,36
+2026-04-20,SKU015,Snacks,Store North,885.0,492.29,0.3,21-30%,85
+2026-04-20,SKU015,Snacks,Store South,885.0,492.29,0.15,11-20%,62
+2026-04-20,SKU015,Snacks,Store West,885.0,492.29,0.1,1-10%,52
+2026-04-20,SKU016,Beverages,Store North,195.0,123.47,0.15,11-20%,77
+2026-04-20,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,73
+2026-04-20,SKU016,Beverages,Store West,195.0,123.47,0.2,11-20%,71
+2026-04-20,SKU017,Beverages,Store North,330.0,198.45,0.0,No discount,79
+2026-04-20,SKU017,Beverages,Store South,330.0,198.45,0.25,21-30%,99
+2026-04-20,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,95
+2026-04-20,SKU018,Beverages,Store North,655.0,384.57,0.15,11-20%,76
+2026-04-20,SKU018,Beverages,Store South,655.0,384.57,0.25,21-30%,64
+2026-04-20,SKU018,Beverages,Store West,655.0,384.57,0.2,11-20%,51
+2026-04-20,SKU019,Beverages,Store North,370.0,218.43,0.0,No discount,68
+2026-04-20,SKU019,Beverages,Store South,370.0,218.43,0.3,21-30%,84
+2026-04-20,SKU019,Beverages,Store West,370.0,218.43,0.2,11-20%,95
+2026-04-20,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,39
+2026-04-20,SKU020,Beverages,Store South,445.0,231.45,0.3,21-30%,102
+2026-04-20,SKU020,Beverages,Store West,445.0,231.45,0.1,1-10%,67
+2026-04-27,SKU001,Baby Care,Store North,885.0,584.93,0.2,11-20%,67
+2026-04-27,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,51
+2026-04-27,SKU001,Baby Care,Store West,885.0,584.93,0.0,No discount,35
+2026-04-27,SKU002,Baby Care,Store North,490.0,327.79,0.1,1-10%,64
+2026-04-27,SKU002,Baby Care,Store South,490.0,327.79,0.15,11-20%,71
+2026-04-27,SKU002,Baby Care,Store West,490.0,327.79,0.15,11-20%,68
+2026-04-27,SKU003,Baby Care,Store North,375.0,218.57,0.3,21-30%,85
+2026-04-27,SKU003,Baby Care,Store South,375.0,218.57,0.25,21-30%,81
+2026-04-27,SKU003,Baby Care,Store West,375.0,218.57,0.05,1-10%,48
+2026-04-27,SKU004,Baby Care,Store North,455.0,287.35,0.25,21-30%,66
+2026-04-27,SKU004,Baby Care,Store South,455.0,287.35,0.3,21-30%,101
+2026-04-27,SKU004,Baby Care,Store West,455.0,287.35,0.05,1-10%,68
+2026-04-27,SKU005,Baby Care,Store North,115.0,69.66,0.05,1-10%,110
+2026-04-27,SKU005,Baby Care,Store South,115.0,69.66,0.3,21-30%,186
+2026-04-27,SKU005,Baby Care,Store West,115.0,69.66,0.15,11-20%,91
+2026-04-27,SKU006,Skincare,Store North,870.0,461.77,0.15,11-20%,55
+2026-04-27,SKU006,Skincare,Store South,870.0,461.77,0.25,21-30%,72
+2026-04-27,SKU006,Skincare,Store West,870.0,461.77,0.3,21-30%,62
+2026-04-27,SKU007,Skincare,Store North,130.0,87.23,0.1,1-10%,97
+2026-04-27,SKU007,Skincare,Store South,130.0,87.23,0.05,1-10%,81
+2026-04-27,SKU007,Skincare,Store West,130.0,87.23,0.05,1-10%,87
+2026-04-27,SKU008,Skincare,Store North,760.0,395.28,0.0,No discount,36
+2026-04-27,SKU008,Skincare,Store South,760.0,395.28,0.0,No discount,47
+2026-04-27,SKU008,Skincare,Store West,760.0,395.28,0.05,1-10%,33
+2026-04-27,SKU009,Skincare,Store North,440.0,250.59,0.1,1-10%,86
+2026-04-27,SKU009,Skincare,Store South,440.0,250.59,0.2,11-20%,46
+2026-04-27,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,67
+2026-04-27,SKU010,Skincare,Store North,200.0,105.67,0.3,21-30%,101
+2026-04-27,SKU010,Skincare,Store South,200.0,105.67,0.15,11-20%,91
+2026-04-27,SKU010,Skincare,Store West,200.0,105.67,0.05,1-10%,90
+2026-04-27,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,115
+2026-04-27,SKU011,Snacks,Store South,270.0,168.6,0.1,1-10%,74
+2026-04-27,SKU011,Snacks,Store West,270.0,168.6,0.15,11-20%,98
+2026-04-27,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,98
+2026-04-27,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,27
+2026-04-27,SKU012,Snacks,Store West,315.0,179.3,0.0,No discount,64
+2026-04-27,SKU013,Snacks,Store North,280.0,149.95,0.2,11-20%,60
+2026-04-27,SKU013,Snacks,Store South,280.0,149.95,0.05,1-10%,62
+2026-04-27,SKU013,Snacks,Store West,280.0,149.95,0.15,11-20%,55
+2026-04-27,SKU014,Snacks,Store North,560.0,356.73,0.0,No discount,58
+2026-04-27,SKU014,Snacks,Store South,560.0,356.73,0.15,11-20%,41
+2026-04-27,SKU014,Snacks,Store West,560.0,356.73,0.15,11-20%,55
+2026-04-27,SKU015,Snacks,Store North,885.0,492.29,0.0,No discount,24
+2026-04-27,SKU015,Snacks,Store South,885.0,492.29,0.3,21-30%,57
+2026-04-27,SKU015,Snacks,Store West,885.0,492.29,0.0,No discount,39
+2026-04-27,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,107
+2026-04-27,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,80
+2026-04-27,SKU016,Beverages,Store West,195.0,123.47,0.25,21-30%,93
+2026-04-27,SKU017,Beverages,Store North,330.0,198.45,0.3,21-30%,45
+2026-04-27,SKU017,Beverages,Store South,330.0,198.45,0.2,11-20%,87
+2026-04-27,SKU017,Beverages,Store West,330.0,198.45,0.2,11-20%,102
+2026-04-27,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,64
+2026-04-27,SKU018,Beverages,Store South,655.0,384.57,0.25,21-30%,102
+2026-04-27,SKU018,Beverages,Store West,655.0,384.57,0.0,No discount,43
+2026-04-27,SKU019,Beverages,Store North,370.0,218.43,0.05,1-10%,52
+2026-04-27,SKU019,Beverages,Store South,370.0,218.43,0.3,21-30%,145
+2026-04-27,SKU019,Beverages,Store West,370.0,218.43,0.3,21-30%,106
+2026-04-27,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,49
+2026-04-27,SKU020,Beverages,Store South,445.0,231.45,0.2,11-20%,69
+2026-04-27,SKU020,Beverages,Store West,445.0,231.45,0.15,11-20%,96
+2026-05-04,SKU001,Baby Care,Store North,885.0,584.93,0.1,1-10%,33
+2026-05-04,SKU001,Baby Care,Store South,885.0,584.93,0.1,1-10%,55
+2026-05-04,SKU001,Baby Care,Store West,885.0,584.93,0.1,1-10%,55
+2026-05-04,SKU002,Baby Care,Store North,490.0,327.79,0.2,11-20%,68
+2026-05-04,SKU002,Baby Care,Store South,490.0,327.79,0.3,21-30%,106
+2026-05-04,SKU002,Baby Care,Store West,490.0,327.79,0.25,21-30%,118
+2026-05-04,SKU003,Baby Care,Store North,375.0,218.57,0.05,1-10%,63
+2026-05-04,SKU003,Baby Care,Store South,375.0,218.57,0.15,11-20%,65
+2026-05-04,SKU003,Baby Care,Store West,375.0,218.57,0.0,No discount,25
+2026-05-04,SKU004,Baby Care,Store North,455.0,287.35,0.15,11-20%,76
+2026-05-04,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,44
+2026-05-04,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,67
+2026-05-04,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,73
+2026-05-04,SKU005,Baby Care,Store South,115.0,69.66,0.25,21-30%,89
+2026-05-04,SKU005,Baby Care,Store West,115.0,69.66,0.2,11-20%,169
+2026-05-04,SKU006,Skincare,Store North,870.0,461.77,0.15,11-20%,64
+2026-05-04,SKU006,Skincare,Store South,870.0,461.77,0.25,21-30%,52
+2026-05-04,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,45
+2026-05-04,SKU007,Skincare,Store North,130.0,87.23,0.25,21-30%,147
+2026-05-04,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,112
+2026-05-04,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,80
+2026-05-04,SKU008,Skincare,Store North,760.0,395.28,0.1,1-10%,22
+2026-05-04,SKU008,Skincare,Store South,760.0,395.28,0.1,1-10%,61
+2026-05-04,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,55
+2026-05-04,SKU009,Skincare,Store North,440.0,250.59,0.25,21-30%,83
+2026-05-04,SKU009,Skincare,Store South,440.0,250.59,0.2,11-20%,46
+2026-05-04,SKU009,Skincare,Store West,440.0,250.59,0.2,11-20%,87
+2026-05-04,SKU010,Skincare,Store North,200.0,105.67,0.25,21-30%,145
+2026-05-04,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,76
+2026-05-04,SKU010,Skincare,Store West,200.0,105.67,0.15,11-20%,142
+2026-05-04,SKU011,Snacks,Store North,270.0,168.6,0.3,21-30%,131
+2026-05-04,SKU011,Snacks,Store South,270.0,168.6,0.25,21-30%,66
+2026-05-04,SKU011,Snacks,Store West,270.0,168.6,0.2,11-20%,81
+2026-05-04,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,57
+2026-05-04,SKU012,Snacks,Store South,315.0,179.3,0.1,1-10%,69
+2026-05-04,SKU012,Snacks,Store West,315.0,179.3,0.15,11-20%,87
+2026-05-04,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,72
+2026-05-04,SKU013,Snacks,Store South,280.0,149.95,0.2,11-20%,73
+2026-05-04,SKU013,Snacks,Store West,280.0,149.95,0.3,21-30%,77
+2026-05-04,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,95
+2026-05-04,SKU014,Snacks,Store South,560.0,356.73,0.2,11-20%,83
+2026-05-04,SKU014,Snacks,Store West,560.0,356.73,0.15,11-20%,76
+2026-05-04,SKU015,Snacks,Store North,885.0,492.29,0.15,11-20%,54
+2026-05-04,SKU015,Snacks,Store South,885.0,492.29,0.2,11-20%,50
+2026-05-04,SKU015,Snacks,Store West,885.0,492.29,0.3,21-30%,53
+2026-05-04,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,132
+2026-05-04,SKU016,Beverages,Store South,195.0,123.47,0.2,11-20%,119
+2026-05-04,SKU016,Beverages,Store West,195.0,123.47,0.1,1-10%,83
+2026-05-04,SKU017,Beverages,Store North,330.0,198.45,0.05,1-10%,46
+2026-05-04,SKU017,Beverages,Store South,330.0,198.45,0.2,11-20%,69
+2026-05-04,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,70
+2026-05-04,SKU018,Beverages,Store North,655.0,384.57,0.2,11-20%,72
+2026-05-04,SKU018,Beverages,Store South,655.0,384.57,0.2,11-20%,104
+2026-05-04,SKU018,Beverages,Store West,655.0,384.57,0.25,21-30%,92
+2026-05-04,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,39
+2026-05-04,SKU019,Beverages,Store South,370.0,218.43,0.25,21-30%,54
+2026-05-04,SKU019,Beverages,Store West,370.0,218.43,0.3,21-30%,47
+2026-05-04,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,52
+2026-05-04,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,54
+2026-05-04,SKU020,Beverages,Store West,445.0,231.45,0.1,1-10%,62
+2026-05-11,SKU001,Baby Care,Store North,885.0,584.93,0.15,11-20%,50
+2026-05-11,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,48
+2026-05-11,SKU001,Baby Care,Store West,885.0,584.93,0.05,1-10%,60
+2026-05-11,SKU002,Baby Care,Store North,490.0,327.79,0.0,No discount,45
+2026-05-11,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,32
+2026-05-11,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,53
+2026-05-11,SKU003,Baby Care,Store North,375.0,218.57,0.0,No discount,54
+2026-05-11,SKU003,Baby Care,Store South,375.0,218.57,0.05,1-10%,75
+2026-05-11,SKU003,Baby Care,Store West,375.0,218.57,0.3,21-30%,113
+2026-05-11,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,68
+2026-05-11,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,39
+2026-05-11,SKU004,Baby Care,Store West,455.0,287.35,0.2,11-20%,77
+2026-05-11,SKU005,Baby Care,Store North,115.0,69.66,0.15,11-20%,149
+2026-05-11,SKU005,Baby Care,Store South,115.0,69.66,0.1,1-10%,102
+2026-05-11,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,75
+2026-05-11,SKU006,Skincare,Store North,870.0,461.77,0.0,No discount,32
+2026-05-11,SKU006,Skincare,Store South,870.0,461.77,0.0,No discount,39
+2026-05-11,SKU006,Skincare,Store West,870.0,461.77,0.25,21-30%,60
+2026-05-11,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,91
+2026-05-11,SKU007,Skincare,Store South,130.0,87.23,0.15,11-20%,110
+2026-05-11,SKU007,Skincare,Store West,130.0,87.23,0.1,1-10%,89
+2026-05-11,SKU008,Skincare,Store North,760.0,395.28,0.3,21-30%,41
+2026-05-11,SKU008,Skincare,Store South,760.0,395.28,0.15,11-20%,70
+2026-05-11,SKU008,Skincare,Store West,760.0,395.28,0.0,No discount,41
+2026-05-11,SKU009,Skincare,Store North,440.0,250.59,0.1,1-10%,87
+2026-05-11,SKU009,Skincare,Store South,440.0,250.59,0.1,1-10%,92
+2026-05-11,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,58
+2026-05-11,SKU010,Skincare,Store North,200.0,105.67,0.2,11-20%,109
+2026-05-11,SKU010,Skincare,Store South,200.0,105.67,0.25,21-30%,115
+2026-05-11,SKU010,Skincare,Store West,200.0,105.67,0.25,21-30%,128
+2026-05-11,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,102
+2026-05-11,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,11
+2026-05-11,SKU011,Snacks,Store West,270.0,168.6,0.3,21-30%,112
+2026-05-11,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,38
+2026-05-11,SKU012,Snacks,Store South,315.0,179.3,0.2,11-20%,93
+2026-05-11,SKU012,Snacks,Store West,315.0,179.3,0.3,21-30%,61
+2026-05-11,SKU013,Snacks,Store North,280.0,149.95,0.2,11-20%,65
+2026-05-11,SKU013,Snacks,Store South,280.0,149.95,0.3,21-30%,79
+2026-05-11,SKU013,Snacks,Store West,280.0,149.95,0.05,1-10%,58
+2026-05-11,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,73
+2026-05-11,SKU014,Snacks,Store South,560.0,356.73,0.2,11-20%,70
+2026-05-11,SKU014,Snacks,Store West,560.0,356.73,0.1,1-10%,70
+2026-05-11,SKU015,Snacks,Store North,885.0,492.29,0.3,21-30%,84
+2026-05-11,SKU015,Snacks,Store South,885.0,492.29,0.0,No discount,55
+2026-05-11,SKU015,Snacks,Store West,885.0,492.29,0.3,21-30%,81
+2026-05-11,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,125
+2026-05-11,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,94
+2026-05-11,SKU016,Beverages,Store West,195.0,123.47,0.05,1-10%,55
+2026-05-11,SKU017,Beverages,Store North,330.0,198.45,0.15,11-20%,86
+2026-05-11,SKU017,Beverages,Store South,330.0,198.45,0.1,1-10%,70
+2026-05-11,SKU017,Beverages,Store West,330.0,198.45,0.05,1-10%,61
+2026-05-11,SKU018,Beverages,Store North,655.0,384.57,0.05,1-10%,28
+2026-05-11,SKU018,Beverages,Store South,655.0,384.57,0.3,21-30%,94
+2026-05-11,SKU018,Beverages,Store West,655.0,384.57,0.1,1-10%,44
+2026-05-11,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,87
+2026-05-11,SKU019,Beverages,Store South,370.0,218.43,0.1,1-10%,68
+2026-05-11,SKU019,Beverages,Store West,370.0,218.43,0.05,1-10%,79
+2026-05-11,SKU020,Beverages,Store North,445.0,231.45,0.1,1-10%,99
+2026-05-11,SKU020,Beverages,Store South,445.0,231.45,0.2,11-20%,52
+2026-05-11,SKU020,Beverages,Store West,445.0,231.45,0.0,No discount,46
+2026-05-18,SKU001,Baby Care,Store North,885.0,584.93,0.3,21-30%,66
+2026-05-18,SKU001,Baby Care,Store South,885.0,584.93,0.25,21-30%,71
+2026-05-18,SKU001,Baby Care,Store West,885.0,584.93,0.1,1-10%,73
+2026-05-18,SKU002,Baby Care,Store North,490.0,327.79,0.1,1-10%,58
+2026-05-18,SKU002,Baby Care,Store South,490.0,327.79,0.3,21-30%,69
+2026-05-18,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,39
+2026-05-18,SKU003,Baby Care,Store North,375.0,218.57,0.05,1-10%,63
+2026-05-18,SKU003,Baby Care,Store South,375.0,218.57,0.0,No discount,67
+2026-05-18,SKU003,Baby Care,Store West,375.0,218.57,0.0,No discount,42
+2026-05-18,SKU004,Baby Care,Store North,455.0,287.35,0.2,11-20%,63
+2026-05-18,SKU004,Baby Care,Store South,455.0,287.35,0.3,21-30%,64
+2026-05-18,SKU004,Baby Care,Store West,455.0,287.35,0.05,1-10%,56
+2026-05-18,SKU005,Baby Care,Store North,115.0,69.66,0.05,1-10%,90
+2026-05-18,SKU005,Baby Care,Store South,115.0,69.66,0.25,21-30%,108
+2026-05-18,SKU005,Baby Care,Store West,115.0,69.66,0.05,1-10%,100
+2026-05-18,SKU006,Skincare,Store North,870.0,461.77,0.25,21-30%,84
+2026-05-18,SKU006,Skincare,Store South,870.0,461.77,0.25,21-30%,84
+2026-05-18,SKU006,Skincare,Store West,870.0,461.77,0.3,21-30%,92
+2026-05-18,SKU007,Skincare,Store North,130.0,87.23,0.25,21-30%,188
+2026-05-18,SKU007,Skincare,Store South,130.0,87.23,0.05,1-10%,107
+2026-05-18,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,66
+2026-05-18,SKU008,Skincare,Store North,760.0,395.28,0.25,21-30%,71
+2026-05-18,SKU008,Skincare,Store South,760.0,395.28,0.1,1-10%,50
+2026-05-18,SKU008,Skincare,Store West,760.0,395.28,0.15,11-20%,44
+2026-05-18,SKU009,Skincare,Store North,440.0,250.59,0.05,1-10%,42
+2026-05-18,SKU009,Skincare,Store South,440.0,250.59,0.0,No discount,56
+2026-05-18,SKU009,Skincare,Store West,440.0,250.59,0.15,11-20%,47
+2026-05-18,SKU010,Skincare,Store North,200.0,105.67,0.3,21-30%,171
+2026-05-18,SKU010,Skincare,Store South,200.0,105.67,0.05,1-10%,54
+2026-05-18,SKU010,Skincare,Store West,200.0,105.67,0.3,21-30%,120
+2026-05-18,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,67
+2026-05-18,SKU011,Snacks,Store South,270.0,168.6,0.1,1-10%,93
+2026-05-18,SKU011,Snacks,Store West,270.0,168.6,0.15,11-20%,86
+2026-05-18,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,49
+2026-05-18,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,137
+2026-05-18,SKU012,Snacks,Store West,315.0,179.3,0.15,11-20%,90
+2026-05-18,SKU013,Snacks,Store North,280.0,149.95,0.25,21-30%,117
+2026-05-18,SKU013,Snacks,Store South,280.0,149.95,0.05,1-10%,77
+2026-05-18,SKU013,Snacks,Store West,280.0,149.95,0.0,No discount,39
+2026-05-18,SKU014,Snacks,Store North,560.0,356.73,0.0,No discount,29
+2026-05-18,SKU014,Snacks,Store South,560.0,356.73,0.2,11-20%,52
+2026-05-18,SKU014,Snacks,Store West,560.0,356.73,0.0,No discount,70
+2026-05-18,SKU015,Snacks,Store North,885.0,492.29,0.1,1-10%,52
+2026-05-18,SKU015,Snacks,Store South,885.0,492.29,0.05,1-10%,43
+2026-05-18,SKU015,Snacks,Store West,885.0,492.29,0.2,11-20%,61
+2026-05-18,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,70
+2026-05-18,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,57
+2026-05-18,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,57
+2026-05-18,SKU017,Beverages,Store North,330.0,198.45,0.25,21-30%,111
+2026-05-18,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,48
+2026-05-18,SKU017,Beverages,Store West,330.0,198.45,0.2,11-20%,94
+2026-05-18,SKU018,Beverages,Store North,655.0,384.57,0.0,No discount,48
+2026-05-18,SKU018,Beverages,Store South,655.0,384.57,0.2,11-20%,43
+2026-05-18,SKU018,Beverages,Store West,655.0,384.57,0.25,21-30%,75
+2026-05-18,SKU019,Beverages,Store North,370.0,218.43,0.15,11-20%,42
+2026-05-18,SKU019,Beverages,Store South,370.0,218.43,0.15,11-20%,67
+2026-05-18,SKU019,Beverages,Store West,370.0,218.43,0.1,1-10%,120
+2026-05-18,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,65
+2026-05-18,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,46
+2026-05-18,SKU020,Beverages,Store West,445.0,231.45,0.3,21-30%,85
+2026-05-25,SKU001,Baby Care,Store North,885.0,584.93,0.1,1-10%,42
+2026-05-25,SKU001,Baby Care,Store South,885.0,584.93,0.1,1-10%,54
+2026-05-25,SKU001,Baby Care,Store West,885.0,584.93,0.2,11-20%,49
+2026-05-25,SKU002,Baby Care,Store North,490.0,327.79,0.15,11-20%,71
+2026-05-25,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,48
+2026-05-25,SKU002,Baby Care,Store West,490.0,327.79,0.3,21-30%,103
+2026-05-25,SKU003,Baby Care,Store North,375.0,218.57,0.05,1-10%,74
+2026-05-25,SKU003,Baby Care,Store South,375.0,218.57,0.3,21-30%,105
+2026-05-25,SKU003,Baby Care,Store West,375.0,218.57,0.0,No discount,52
+2026-05-25,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,56
+2026-05-25,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,33
+2026-05-25,SKU004,Baby Care,Store West,455.0,287.35,0.05,1-10%,40
+2026-05-25,SKU005,Baby Care,Store North,115.0,69.66,0.15,11-20%,137
+2026-05-25,SKU005,Baby Care,Store South,115.0,69.66,0.15,11-20%,118
+2026-05-25,SKU005,Baby Care,Store West,115.0,69.66,0.05,1-10%,86
+2026-05-25,SKU006,Skincare,Store North,870.0,461.77,0.0,No discount,37
+2026-05-25,SKU006,Skincare,Store South,870.0,461.77,0.1,1-10%,50
+2026-05-25,SKU006,Skincare,Store West,870.0,461.77,0.25,21-30%,53
+2026-05-25,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,97
+2026-05-25,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,71
+2026-05-25,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,90
+2026-05-25,SKU008,Skincare,Store North,760.0,395.28,0.0,No discount,49
+2026-05-25,SKU008,Skincare,Store South,760.0,395.28,0.3,21-30%,80
+2026-05-25,SKU008,Skincare,Store West,760.0,395.28,0.3,21-30%,71
+2026-05-25,SKU009,Skincare,Store North,440.0,250.59,0.2,11-20%,38
+2026-05-25,SKU009,Skincare,Store South,440.0,250.59,0.1,1-10%,50
+2026-05-25,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,66
+2026-05-25,SKU010,Skincare,Store North,200.0,105.67,0.25,21-30%,107
+2026-05-25,SKU010,Skincare,Store South,200.0,105.67,0.05,1-10%,48
+2026-05-25,SKU010,Skincare,Store West,200.0,105.67,0.1,1-10%,76
+2026-05-25,SKU011,Snacks,Store North,270.0,168.6,0.15,11-20%,83
+2026-05-25,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,74
+2026-05-25,SKU011,Snacks,Store West,270.0,168.6,0.3,21-30%,100
+2026-05-25,SKU012,Snacks,Store North,315.0,179.3,0.3,21-30%,118
+2026-05-25,SKU012,Snacks,Store South,315.0,179.3,0.1,1-10%,56
+2026-05-25,SKU012,Snacks,Store West,315.0,179.3,0.1,1-10%,81
+2026-05-25,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,83
+2026-05-25,SKU013,Snacks,Store South,280.0,149.95,0.3,21-30%,57
+2026-05-25,SKU013,Snacks,Store West,280.0,149.95,0.2,11-20%,127
+2026-05-25,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,106
+2026-05-25,SKU014,Snacks,Store South,560.0,356.73,0.3,21-30%,105
+2026-05-25,SKU014,Snacks,Store West,560.0,356.73,0.1,1-10%,71
+2026-05-25,SKU015,Snacks,Store North,885.0,492.29,0.15,11-20%,62
+2026-05-25,SKU015,Snacks,Store South,885.0,492.29,0.2,11-20%,47
+2026-05-25,SKU015,Snacks,Store West,885.0,492.29,0.05,1-10%,51
+2026-05-25,SKU016,Beverages,Store North,195.0,123.47,0.1,1-10%,98
+2026-05-25,SKU016,Beverages,Store South,195.0,123.47,0.25,21-30%,107
+2026-05-25,SKU016,Beverages,Store West,195.0,123.47,0.05,1-10%,54
+2026-05-25,SKU017,Beverages,Store North,330.0,198.45,0.1,1-10%,64
+2026-05-25,SKU017,Beverages,Store South,330.0,198.45,0.05,1-10%,77
+2026-05-25,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,68
+2026-05-25,SKU018,Beverages,Store North,655.0,384.57,0.15,11-20%,88
+2026-05-25,SKU018,Beverages,Store South,655.0,384.57,0.25,21-30%,89
+2026-05-25,SKU018,Beverages,Store West,655.0,384.57,0.15,11-20%,71
+2026-05-25,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,98
+2026-05-25,SKU019,Beverages,Store South,370.0,218.43,0.0,No discount,62
+2026-05-25,SKU019,Beverages,Store West,370.0,218.43,0.05,1-10%,55
+2026-05-25,SKU020,Beverages,Store North,445.0,231.45,0.05,1-10%,71
+2026-05-25,SKU020,Beverages,Store South,445.0,231.45,0.15,11-20%,73
+2026-05-25,SKU020,Beverages,Store West,445.0,231.45,0.0,No discount,57
+2026-06-01,SKU001,Baby Care,Store North,885.0,584.93,0.05,1-10%,34
+2026-06-01,SKU001,Baby Care,Store South,885.0,584.93,0.3,21-30%,74
+2026-06-01,SKU001,Baby Care,Store West,885.0,584.93,0.15,11-20%,58
+2026-06-01,SKU002,Baby Care,Store North,490.0,327.79,0.25,21-30%,96
+2026-06-01,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,71
+2026-06-01,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,61
+2026-06-01,SKU003,Baby Care,Store North,375.0,218.57,0.3,21-30%,108
+2026-06-01,SKU003,Baby Care,Store South,375.0,218.57,0.3,21-30%,68
+2026-06-01,SKU003,Baby Care,Store West,375.0,218.57,0.1,1-10%,50
+2026-06-01,SKU004,Baby Care,Store North,455.0,287.35,0.25,21-30%,62
+2026-06-01,SKU004,Baby Care,Store South,455.0,287.35,0.15,11-20%,100
+2026-06-01,SKU004,Baby Care,Store West,455.0,287.35,0.0,No discount,65
+2026-06-01,SKU005,Baby Care,Store North,115.0,69.66,0.0,No discount,63
+2026-06-01,SKU005,Baby Care,Store South,115.0,69.66,0.0,No discount,74
+2026-06-01,SKU005,Baby Care,Store West,115.0,69.66,0.15,11-20%,111
+2026-06-01,SKU006,Skincare,Store North,870.0,461.77,0.2,11-20%,45
+2026-06-01,SKU006,Skincare,Store South,870.0,461.77,0.0,No discount,54
+2026-06-01,SKU006,Skincare,Store West,870.0,461.77,0.25,21-30%,97
+2026-06-01,SKU007,Skincare,Store North,130.0,87.23,0.25,21-30%,102
+2026-06-01,SKU007,Skincare,Store South,130.0,87.23,0.3,21-30%,146
+2026-06-01,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,71
+2026-06-01,SKU008,Skincare,Store North,760.0,395.28,0.2,11-20%,50
+2026-06-01,SKU008,Skincare,Store South,760.0,395.28,0.15,11-20%,88
+2026-06-01,SKU008,Skincare,Store West,760.0,395.28,0.2,11-20%,41
+2026-06-01,SKU009,Skincare,Store North,440.0,250.59,0.1,1-10%,45
+2026-06-01,SKU009,Skincare,Store South,440.0,250.59,0.1,1-10%,68
+2026-06-01,SKU009,Skincare,Store West,440.0,250.59,0.2,11-20%,85
+2026-06-01,SKU010,Skincare,Store North,200.0,105.67,0.0,No discount,56
+2026-06-01,SKU010,Skincare,Store South,200.0,105.67,0.2,11-20%,104
+2026-06-01,SKU010,Skincare,Store West,200.0,105.67,0.0,No discount,96
+2026-06-01,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,59
+2026-06-01,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,75
+2026-06-01,SKU011,Snacks,Store West,270.0,168.6,0.0,No discount,74
+2026-06-01,SKU012,Snacks,Store North,315.0,179.3,0.3,21-30%,111
+2026-06-01,SKU012,Snacks,Store South,315.0,179.3,0.15,11-20%,97
+2026-06-01,SKU012,Snacks,Store West,315.0,179.3,0.2,11-20%,96
+2026-06-01,SKU013,Snacks,Store North,280.0,149.95,0.3,21-30%,133
+2026-06-01,SKU013,Snacks,Store South,280.0,149.95,0.3,21-30%,102
+2026-06-01,SKU013,Snacks,Store West,280.0,149.95,0.25,21-30%,60
+2026-06-01,SKU014,Snacks,Store North,560.0,356.73,0.3,21-30%,91
+2026-06-01,SKU014,Snacks,Store South,560.0,356.73,0.05,1-10%,30
+2026-06-01,SKU014,Snacks,Store West,560.0,356.73,0.05,1-10%,45
+2026-06-01,SKU015,Snacks,Store North,885.0,492.29,0.25,21-30%,63
+2026-06-01,SKU015,Snacks,Store South,885.0,492.29,0.25,21-30%,66
+2026-06-01,SKU015,Snacks,Store West,885.0,492.29,0.25,21-30%,63
+2026-06-01,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,76
+2026-06-01,SKU016,Beverages,Store South,195.0,123.47,0.3,21-30%,130
+2026-06-01,SKU016,Beverages,Store West,195.0,123.47,0.3,21-30%,79
+2026-06-01,SKU017,Beverages,Store North,330.0,198.45,0.3,21-30%,87
+2026-06-01,SKU017,Beverages,Store South,330.0,198.45,0.0,No discount,65
+2026-06-01,SKU017,Beverages,Store West,330.0,198.45,0.2,11-20%,68
+2026-06-01,SKU018,Beverages,Store North,655.0,384.57,0.05,1-10%,62
+2026-06-01,SKU018,Beverages,Store South,655.0,384.57,0.3,21-30%,99
+2026-06-01,SKU018,Beverages,Store West,655.0,384.57,0.3,21-30%,61
+2026-06-01,SKU019,Beverages,Store North,370.0,218.43,0.25,21-30%,124
+2026-06-01,SKU019,Beverages,Store South,370.0,218.43,0.05,1-10%,76
+2026-06-01,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,62
+2026-06-01,SKU020,Beverages,Store North,445.0,231.45,0.3,21-30%,97
+2026-06-01,SKU020,Beverages,Store South,445.0,231.45,0.15,11-20%,60
+2026-06-01,SKU020,Beverages,Store West,445.0,231.45,0.25,21-30%,81
+2026-06-08,SKU001,Baby Care,Store North,885.0,584.93,0.15,11-20%,75
+2026-06-08,SKU001,Baby Care,Store South,885.0,584.93,0.1,1-10%,57
+2026-06-08,SKU001,Baby Care,Store West,885.0,584.93,0.05,1-10%,55
+2026-06-08,SKU002,Baby Care,Store North,490.0,327.79,0.1,1-10%,40
+2026-06-08,SKU002,Baby Care,Store South,490.0,327.79,0.2,11-20%,66
+2026-06-08,SKU002,Baby Care,Store West,490.0,327.79,0.1,1-10%,84
+2026-06-08,SKU003,Baby Care,Store North,375.0,218.57,0.0,No discount,74
+2026-06-08,SKU003,Baby Care,Store South,375.0,218.57,0.2,11-20%,104
+2026-06-08,SKU003,Baby Care,Store West,375.0,218.57,0.3,21-30%,95
+2026-06-08,SKU004,Baby Care,Store North,455.0,287.35,0.3,21-30%,131
+2026-06-08,SKU004,Baby Care,Store South,455.0,287.35,0.3,21-30%,80
+2026-06-08,SKU004,Baby Care,Store West,455.0,287.35,0.1,1-10%,71
+2026-06-08,SKU005,Baby Care,Store North,115.0,69.66,0.1,1-10%,133
+2026-06-08,SKU005,Baby Care,Store South,115.0,69.66,0.3,21-30%,105
+2026-06-08,SKU005,Baby Care,Store West,115.0,69.66,0.1,1-10%,122
+2026-06-08,SKU006,Skincare,Store North,870.0,461.77,0.25,21-30%,60
+2026-06-08,SKU006,Skincare,Store South,870.0,461.77,0.25,21-30%,89
+2026-06-08,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,57
+2026-06-08,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,54
+2026-06-08,SKU007,Skincare,Store South,130.0,87.23,0.2,11-20%,112
+2026-06-08,SKU007,Skincare,Store West,130.0,87.23,0.1,1-10%,137
+2026-06-08,SKU008,Skincare,Store North,760.0,395.28,0.2,11-20%,77
+2026-06-08,SKU008,Skincare,Store South,760.0,395.28,0.05,1-10%,50
+2026-06-08,SKU008,Skincare,Store West,760.0,395.28,0.1,1-10%,63
+2026-06-08,SKU009,Skincare,Store North,440.0,250.59,0.0,No discount,74
+2026-06-08,SKU009,Skincare,Store South,440.0,250.59,0.3,21-30%,123
+2026-06-08,SKU009,Skincare,Store West,440.0,250.59,0.2,11-20%,62
+2026-06-08,SKU010,Skincare,Store North,200.0,105.67,0.15,11-20%,77
+2026-06-08,SKU010,Skincare,Store South,200.0,105.67,0.3,21-30%,131
+2026-06-08,SKU010,Skincare,Store West,200.0,105.67,0.3,21-30%,104
+2026-06-08,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,73
+2026-06-08,SKU011,Snacks,Store South,270.0,168.6,0.25,21-30%,105
+2026-06-08,SKU011,Snacks,Store West,270.0,168.6,0.25,21-30%,84
+2026-06-08,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,37
+2026-06-08,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,123
+2026-06-08,SKU012,Snacks,Store West,315.0,179.3,0.1,1-10%,107
+2026-06-08,SKU013,Snacks,Store North,280.0,149.95,0.25,21-30%,94
+2026-06-08,SKU013,Snacks,Store South,280.0,149.95,0.3,21-30%,132
+2026-06-08,SKU013,Snacks,Store West,280.0,149.95,0.15,11-20%,116
+2026-06-08,SKU014,Snacks,Store North,560.0,356.73,0.0,No discount,55
+2026-06-08,SKU014,Snacks,Store South,560.0,356.73,0.0,No discount,25
+2026-06-08,SKU014,Snacks,Store West,560.0,356.73,0.05,1-10%,60
+2026-06-08,SKU015,Snacks,Store North,885.0,492.29,0.1,1-10%,55
+2026-06-08,SKU015,Snacks,Store South,885.0,492.29,0.3,21-30%,69
+2026-06-08,SKU015,Snacks,Store West,885.0,492.29,0.2,11-20%,50
+2026-06-08,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,72
+2026-06-08,SKU016,Beverages,Store South,195.0,123.47,0.05,1-10%,87
+2026-06-08,SKU016,Beverages,Store West,195.0,123.47,0.2,11-20%,133
+2026-06-08,SKU017,Beverages,Store North,330.0,198.45,0.0,No discount,64
+2026-06-08,SKU017,Beverages,Store South,330.0,198.45,0.15,11-20%,78
+2026-06-08,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,71
+2026-06-08,SKU018,Beverages,Store North,655.0,384.57,0.0,No discount,50
+2026-06-08,SKU018,Beverages,Store South,655.0,384.57,0.0,No discount,52
+2026-06-08,SKU018,Beverages,Store West,655.0,384.57,0.15,11-20%,76
+2026-06-08,SKU019,Beverages,Store North,370.0,218.43,0.3,21-30%,105
+2026-06-08,SKU019,Beverages,Store South,370.0,218.43,0.0,No discount,66
+2026-06-08,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,62
+2026-06-08,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,41
+2026-06-08,SKU020,Beverages,Store South,445.0,231.45,0.0,No discount,54
+2026-06-08,SKU020,Beverages,Store West,445.0,231.45,0.05,1-10%,47
+2026-06-15,SKU001,Baby Care,Store North,885.0,584.93,0.2,11-20%,49
+2026-06-15,SKU001,Baby Care,Store South,885.0,584.93,0.1,1-10%,61
+2026-06-15,SKU001,Baby Care,Store West,885.0,584.93,0.2,11-20%,61
+2026-06-15,SKU002,Baby Care,Store North,490.0,327.79,0.25,21-30%,59
+2026-06-15,SKU002,Baby Care,Store South,490.0,327.79,0.25,21-30%,87
+2026-06-15,SKU002,Baby Care,Store West,490.0,327.79,0.3,21-30%,79
+2026-06-15,SKU003,Baby Care,Store North,375.0,218.57,0.3,21-30%,126
+2026-06-15,SKU003,Baby Care,Store South,375.0,218.57,0.15,11-20%,46
+2026-06-15,SKU003,Baby Care,Store West,375.0,218.57,0.05,1-10%,47
+2026-06-15,SKU004,Baby Care,Store North,455.0,287.35,0.3,21-30%,81
+2026-06-15,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,34
+2026-06-15,SKU004,Baby Care,Store West,455.0,287.35,0.2,11-20%,39
+2026-06-15,SKU005,Baby Care,Store North,115.0,69.66,0.2,11-20%,126
+2026-06-15,SKU005,Baby Care,Store South,115.0,69.66,0.0,No discount,76
+2026-06-15,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,42
+2026-06-15,SKU006,Skincare,Store North,870.0,461.77,0.3,21-30%,71
+2026-06-15,SKU006,Skincare,Store South,870.0,461.77,0.15,11-20%,59
+2026-06-15,SKU006,Skincare,Store West,870.0,461.77,0.0,No discount,60
+2026-06-15,SKU007,Skincare,Store North,130.0,87.23,0.0,No discount,86
+2026-06-15,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,79
+2026-06-15,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,77
+2026-06-15,SKU008,Skincare,Store North,760.0,395.28,0.3,21-30%,90
+2026-06-15,SKU008,Skincare,Store South,760.0,395.28,0.05,1-10%,52
+2026-06-15,SKU008,Skincare,Store West,760.0,395.28,0.2,11-20%,89
+2026-06-15,SKU009,Skincare,Store North,440.0,250.59,0.3,21-30%,97
+2026-06-15,SKU009,Skincare,Store South,440.0,250.59,0.25,21-30%,115
+2026-06-15,SKU009,Skincare,Store West,440.0,250.59,0.25,21-30%,113
+2026-06-15,SKU010,Skincare,Store North,200.0,105.67,0.25,21-30%,83
+2026-06-15,SKU010,Skincare,Store South,200.0,105.67,0.1,1-10%,46
+2026-06-15,SKU010,Skincare,Store West,200.0,105.67,0.0,No discount,73
+2026-06-15,SKU011,Snacks,Store North,270.0,168.6,0.2,11-20%,70
+2026-06-15,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,57
+2026-06-15,SKU011,Snacks,Store West,270.0,168.6,0.0,No discount,58
+2026-06-15,SKU012,Snacks,Store North,315.0,179.3,0.1,1-10%,53
+2026-06-15,SKU012,Snacks,Store South,315.0,179.3,0.1,1-10%,101
+2026-06-15,SKU012,Snacks,Store West,315.0,179.3,0.2,11-20%,76
+2026-06-15,SKU013,Snacks,Store North,280.0,149.95,0.25,21-30%,103
+2026-06-15,SKU013,Snacks,Store South,280.0,149.95,0.0,No discount,55
+2026-06-15,SKU013,Snacks,Store West,280.0,149.95,0.3,21-30%,95
+2026-06-15,SKU014,Snacks,Store North,560.0,356.73,0.15,11-20%,72
+2026-06-15,SKU014,Snacks,Store South,560.0,356.73,0.15,11-20%,42
+2026-06-15,SKU014,Snacks,Store West,560.0,356.73,0.3,21-30%,45
+2026-06-15,SKU015,Snacks,Store North,885.0,492.29,0.0,No discount,36
+2026-06-15,SKU015,Snacks,Store South,885.0,492.29,0.15,11-20%,67
+2026-06-15,SKU015,Snacks,Store West,885.0,492.29,0.2,11-20%,57
+2026-06-15,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,86
+2026-06-15,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,108
+2026-06-15,SKU016,Beverages,Store West,195.0,123.47,0.2,11-20%,82
+2026-06-15,SKU017,Beverages,Store North,330.0,198.45,0.0,No discount,45
+2026-06-15,SKU017,Beverages,Store South,330.0,198.45,0.3,21-30%,101
+2026-06-15,SKU017,Beverages,Store West,330.0,198.45,0.25,21-30%,99
+2026-06-15,SKU018,Beverages,Store North,655.0,384.57,0.05,1-10%,41
+2026-06-15,SKU018,Beverages,Store South,655.0,384.57,0.0,No discount,37
+2026-06-15,SKU018,Beverages,Store West,655.0,384.57,0.25,21-30%,71
+2026-06-15,SKU019,Beverages,Store North,370.0,218.43,0.1,1-10%,83
+2026-06-15,SKU019,Beverages,Store South,370.0,218.43,0.1,1-10%,93
+2026-06-15,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,41
+2026-06-15,SKU020,Beverages,Store North,445.0,231.45,0.3,21-30%,69
+2026-06-15,SKU020,Beverages,Store South,445.0,231.45,0.25,21-30%,61
+2026-06-15,SKU020,Beverages,Store West,445.0,231.45,0.0,No discount,43
+2026-06-22,SKU001,Baby Care,Store North,885.0,584.93,0.25,21-30%,83
+2026-06-22,SKU001,Baby Care,Store South,885.0,584.93,0.1,1-10%,59
+2026-06-22,SKU001,Baby Care,Store West,885.0,584.93,0.1,1-10%,42
+2026-06-22,SKU002,Baby Care,Store North,490.0,327.79,0.25,21-30%,81
+2026-06-22,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,73
+2026-06-22,SKU002,Baby Care,Store West,490.0,327.79,0.0,No discount,61
+2026-06-22,SKU003,Baby Care,Store North,375.0,218.57,0.25,21-30%,81
+2026-06-22,SKU003,Baby Care,Store South,375.0,218.57,0.3,21-30%,110
+2026-06-22,SKU003,Baby Care,Store West,375.0,218.57,0.2,11-20%,94
+2026-06-22,SKU004,Baby Care,Store North,455.0,287.35,0.25,21-30%,108
+2026-06-22,SKU004,Baby Care,Store South,455.0,287.35,0.0,No discount,59
+2026-06-22,SKU004,Baby Care,Store West,455.0,287.35,0.05,1-10%,63
+2026-06-22,SKU005,Baby Care,Store North,115.0,69.66,0.2,11-20%,97
+2026-06-22,SKU005,Baby Care,Store South,115.0,69.66,0.1,1-10%,141
+2026-06-22,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,86
+2026-06-22,SKU006,Skincare,Store North,870.0,461.77,0.05,1-10%,41
+2026-06-22,SKU006,Skincare,Store South,870.0,461.77,0.05,1-10%,63
+2026-06-22,SKU006,Skincare,Store West,870.0,461.77,0.15,11-20%,61
+2026-06-22,SKU007,Skincare,Store North,130.0,87.23,0.2,11-20%,129
+2026-06-22,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,73
+2026-06-22,SKU007,Skincare,Store West,130.0,87.23,0.0,No discount,76
+2026-06-22,SKU008,Skincare,Store North,760.0,395.28,0.1,1-10%,34
+2026-06-22,SKU008,Skincare,Store South,760.0,395.28,0.1,1-10%,75
+2026-06-22,SKU008,Skincare,Store West,760.0,395.28,0.2,11-20%,53
+2026-06-22,SKU009,Skincare,Store North,440.0,250.59,0.25,21-30%,70
+2026-06-22,SKU009,Skincare,Store South,440.0,250.59,0.2,11-20%,77
+2026-06-22,SKU009,Skincare,Store West,440.0,250.59,0.25,21-30%,96
+2026-06-22,SKU010,Skincare,Store North,200.0,105.67,0.15,11-20%,125
+2026-06-22,SKU010,Skincare,Store South,200.0,105.67,0.0,No discount,78
+2026-06-22,SKU010,Skincare,Store West,200.0,105.67,0.15,11-20%,106
+2026-06-22,SKU011,Snacks,Store North,270.0,168.6,0.0,No discount,82
+2026-06-22,SKU011,Snacks,Store South,270.0,168.6,0.0,No discount,54
+2026-06-22,SKU011,Snacks,Store West,270.0,168.6,0.0,No discount,47
+2026-06-22,SKU012,Snacks,Store North,315.0,179.3,0.0,No discount,68
+2026-06-22,SKU012,Snacks,Store South,315.0,179.3,0.1,1-10%,74
+2026-06-22,SKU012,Snacks,Store West,315.0,179.3,0.0,No discount,55
+2026-06-22,SKU013,Snacks,Store North,280.0,149.95,0.05,1-10%,87
+2026-06-22,SKU013,Snacks,Store South,280.0,149.95,0.1,1-10%,105
+2026-06-22,SKU013,Snacks,Store West,280.0,149.95,0.3,21-30%,130
+2026-06-22,SKU014,Snacks,Store North,560.0,356.73,0.3,21-30%,87
+2026-06-22,SKU014,Snacks,Store South,560.0,356.73,0.0,No discount,54
+2026-06-22,SKU014,Snacks,Store West,560.0,356.73,0.05,1-10%,78
+2026-06-22,SKU015,Snacks,Store North,885.0,492.29,0.25,21-30%,61
+2026-06-22,SKU015,Snacks,Store South,885.0,492.29,0.2,11-20%,36
+2026-06-22,SKU015,Snacks,Store West,885.0,492.29,0.05,1-10%,47
+2026-06-22,SKU016,Beverages,Store North,195.0,123.47,0.2,11-20%,154
+2026-06-22,SKU016,Beverages,Store South,195.0,123.47,0.2,11-20%,128
+2026-06-22,SKU016,Beverages,Store West,195.0,123.47,0.0,No discount,75
+2026-06-22,SKU017,Beverages,Store North,330.0,198.45,0.05,1-10%,67
+2026-06-22,SKU017,Beverages,Store South,330.0,198.45,0.3,21-30%,98
+2026-06-22,SKU017,Beverages,Store West,330.0,198.45,0.3,21-30%,112
+2026-06-22,SKU018,Beverages,Store North,655.0,384.57,0.15,11-20%,76
+2026-06-22,SKU018,Beverages,Store South,655.0,384.57,0.25,21-30%,46
+2026-06-22,SKU018,Beverages,Store West,655.0,384.57,0.1,1-10%,63
+2026-06-22,SKU019,Beverages,Store North,370.0,218.43,0.15,11-20%,61
+2026-06-22,SKU019,Beverages,Store South,370.0,218.43,0.25,21-30%,95
+2026-06-22,SKU019,Beverages,Store West,370.0,218.43,0.25,21-30%,94
+2026-06-22,SKU020,Beverages,Store North,445.0,231.45,0.1,1-10%,75
+2026-06-22,SKU020,Beverages,Store South,445.0,231.45,0.1,1-10%,76
+2026-06-22,SKU020,Beverages,Store West,445.0,231.45,0.15,11-20%,55
+2026-06-29,SKU001,Baby Care,Store North,885.0,584.93,0.25,21-30%,81
+2026-06-29,SKU001,Baby Care,Store South,885.0,584.93,0.0,No discount,45
+2026-06-29,SKU001,Baby Care,Store West,885.0,584.93,0.25,21-30%,93
+2026-06-29,SKU002,Baby Care,Store North,490.0,327.79,0.2,11-20%,44
+2026-06-29,SKU002,Baby Care,Store South,490.0,327.79,0.1,1-10%,53
+2026-06-29,SKU002,Baby Care,Store West,490.0,327.79,0.05,1-10%,68
+2026-06-29,SKU003,Baby Care,Store North,375.0,218.57,0.2,11-20%,75
+2026-06-29,SKU003,Baby Care,Store South,375.0,218.57,0.25,21-30%,55
+2026-06-29,SKU003,Baby Care,Store West,375.0,218.57,0.05,1-10%,69
+2026-06-29,SKU004,Baby Care,Store North,455.0,287.35,0.0,No discount,56
+2026-06-29,SKU004,Baby Care,Store South,455.0,287.35,0.3,21-30%,73
+2026-06-29,SKU004,Baby Care,Store West,455.0,287.35,0.15,11-20%,83
+2026-06-29,SKU005,Baby Care,Store North,115.0,69.66,0.3,21-30%,167
+2026-06-29,SKU005,Baby Care,Store South,115.0,69.66,0.15,11-20%,128
+2026-06-29,SKU005,Baby Care,Store West,115.0,69.66,0.0,No discount,89
+2026-06-29,SKU006,Skincare,Store North,870.0,461.77,0.0,No discount,46
+2026-06-29,SKU006,Skincare,Store South,870.0,461.77,0.05,1-10%,63
+2026-06-29,SKU006,Skincare,Store West,870.0,461.77,0.1,1-10%,43
+2026-06-29,SKU007,Skincare,Store North,130.0,87.23,0.3,21-30%,182
+2026-06-29,SKU007,Skincare,Store South,130.0,87.23,0.0,No discount,54
+2026-06-29,SKU007,Skincare,Store West,130.0,87.23,0.3,21-30%,106
+2026-06-29,SKU008,Skincare,Store North,760.0,395.28,0.0,No discount,36
+2026-06-29,SKU008,Skincare,Store South,760.0,395.28,0.1,1-10%,34
+2026-06-29,SKU008,Skincare,Store West,760.0,395.28,0.05,1-10%,36
+2026-06-29,SKU009,Skincare,Store North,440.0,250.59,0.1,1-10%,75
+2026-06-29,SKU009,Skincare,Store South,440.0,250.59,0.25,21-30%,83
+2026-06-29,SKU009,Skincare,Store West,440.0,250.59,0.0,No discount,51
+2026-06-29,SKU010,Skincare,Store North,200.0,105.67,0.25,21-30%,110
+2026-06-29,SKU010,Skincare,Store South,200.0,105.67,0.1,1-10%,106
+2026-06-29,SKU010,Skincare,Store West,200.0,105.67,0.05,1-10%,43
+2026-06-29,SKU011,Snacks,Store North,270.0,168.6,0.25,21-30%,133
+2026-06-29,SKU011,Snacks,Store South,270.0,168.6,0.3,21-30%,114
+2026-06-29,SKU011,Snacks,Store West,270.0,168.6,0.1,1-10%,83
+2026-06-29,SKU012,Snacks,Store North,315.0,179.3,0.15,11-20%,48
+2026-06-29,SKU012,Snacks,Store South,315.0,179.3,0.3,21-30%,124
+2026-06-29,SKU012,Snacks,Store West,315.0,179.3,0.1,1-10%,111
+2026-06-29,SKU013,Snacks,Store North,280.0,149.95,0.0,No discount,42
+2026-06-29,SKU013,Snacks,Store South,280.0,149.95,0.2,11-20%,78
+2026-06-29,SKU013,Snacks,Store West,280.0,149.95,0.05,1-10%,75
+2026-06-29,SKU014,Snacks,Store North,560.0,356.73,0.2,11-20%,38
+2026-06-29,SKU014,Snacks,Store South,560.0,356.73,0.1,1-10%,44
+2026-06-29,SKU014,Snacks,Store West,560.0,356.73,0.05,1-10%,47
+2026-06-29,SKU015,Snacks,Store North,885.0,492.29,0.05,1-10%,57
+2026-06-29,SKU015,Snacks,Store South,885.0,492.29,0.3,21-30%,83
+2026-06-29,SKU015,Snacks,Store West,885.0,492.29,0.1,1-10%,47
+2026-06-29,SKU016,Beverages,Store North,195.0,123.47,0.0,No discount,68
+2026-06-29,SKU016,Beverages,Store South,195.0,123.47,0.0,No discount,48
+2026-06-29,SKU016,Beverages,Store West,195.0,123.47,0.3,21-30%,123
+2026-06-29,SKU017,Beverages,Store North,330.0,198.45,0.0,No discount,68
+2026-06-29,SKU017,Beverages,Store South,330.0,198.45,0.05,1-10%,64
+2026-06-29,SKU017,Beverages,Store West,330.0,198.45,0.0,No discount,49
+2026-06-29,SKU018,Beverages,Store North,655.0,384.57,0.0,No discount,50
+2026-06-29,SKU018,Beverages,Store South,655.0,384.57,0.3,21-30%,61
+2026-06-29,SKU018,Beverages,Store West,655.0,384.57,0.25,21-30%,63
+2026-06-29,SKU019,Beverages,Store North,370.0,218.43,0.05,1-10%,67
+2026-06-29,SKU019,Beverages,Store South,370.0,218.43,0.1,1-10%,74
+2026-06-29,SKU019,Beverages,Store West,370.0,218.43,0.0,No discount,65
+2026-06-29,SKU020,Beverages,Store North,445.0,231.45,0.0,No discount,50
+2026-06-29,SKU020,Beverages,Store South,445.0,231.45,0.15,11-20%,94
+2026-06-29,SKU020,Beverages,Store West,445.0,231.45,0.1,1-10%,80

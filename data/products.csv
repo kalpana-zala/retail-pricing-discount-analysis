@@ -1,0 +1,21 @@
+SKU,Product,Category,Brand,MRP (INR),Unit Cost (INR)
+SKU001,Diapers M,Baby Care,Brand B,885.0,584.93
+SKU002,Diapers L,Baby Care,Brand C,490.0,327.79
+SKU003,Baby Wipes,Baby Care,Brand D,375.0,218.57
+SKU004,Baby Lotion,Baby Care,Brand E,455.0,287.35
+SKU005,Baby Shampoo,Baby Care,Brand A,115.0,69.66
+SKU006,Face Wash,Skincare,Brand B,870.0,461.77
+SKU007,Moisturiser,Skincare,Brand C,130.0,87.23
+SKU008,Sunscreen SPF50,Skincare,Brand D,760.0,395.28
+SKU009,Night Cream,Skincare,Brand E,440.0,250.59
+SKU010,Body Lotion,Skincare,Brand A,200.0,105.67
+SKU011,Potato Chips,Snacks,Brand B,270.0,168.6
+SKU012,Nachos,Snacks,Brand C,315.0,179.3
+SKU013,Roasted Nuts,Snacks,Brand D,280.0,149.95
+SKU014,Cookies,Snacks,Brand E,560.0,356.73
+SKU015,Protein Bar,Snacks,Brand A,885.0,492.29
+SKU016,Cola 750ml,Beverages,Brand B,195.0,123.47
+SKU017,Orange Juice 1L,Beverages,Brand C,330.0,198.45
+SKU018,Green Tea 25s,Beverages,Brand D,655.0,384.57
+SKU019,Instant Coffee,Beverages,Brand E,370.0,218.43
+SKU020,Energy Drink,Beverages,Brand A,445.0,231.45
